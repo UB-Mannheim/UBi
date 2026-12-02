@@ -60,32 +60,6 @@ Eine Infrastruktur für Befragungen und langfristige Studie an der Universität 
 Jeden vierten Donnerstag im Monat von 14:00 bis 15:00 Uhr findet eine offene FDZ-Sprechstunde statt. Eine vorherige Anmeldung ist nicht erforderlich. Zoom-Zugang zur FDZ-Sprechstunde: [https://fdz.bib.uni-mannheim.de/sprechstunde](https://fdz.bib.uni-mannheim.de/sprechstunde); Meeting-ID: 634 4362 2069; Kenncode: 884516
 
 
-## Das FDZ-Team – Kontakt
-
-
-
-### Dr. Irene Schumm
-
-Leiterin der Abteilung Forschungsdatenzentrum
-
-Aufgaben:
-
-- Konzeption, Beantragung, Support und Steuerung von Drittmittelprojekten
-- Beratung und Schulungen im Bereich Forschungsdatenmanagement
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 285, 68161 Mannheim
-- Telefon: +49 621 181-2955
-- E-Mail: irene.schumm@uni-mannheim.de
-- ORCID-ID: 0000-0002-0167-3683 (https://orcid.org/0000-0002-0167-3683)
-
-
-### Jan Kamlah
-
-Data Scientist | Projektmitarbeiter (Automatische Text- und Dokumentenerkennung)
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-- Telefon: +49 621 181-2777
-- E-Mail: jan.kamlah@uni-mannheim.de
-
-
 ### Dr. Phil Kolbe
 
 Referent für Forschungsdatenmanagement (Sozialwissenschaften)
@@ -118,46 +92,6 @@ Aufgaben:
 - Telefon: +49 621 181-2714
 - E-Mail: vasilka.paunova@uni-mannheim.de
 - ORCID-ID: 0000-0002-8961-509X (https://orcid.org/0000-0002-8961-509X)
-
-
-### Thomas Schmidt, M.A.
-
-Data Steward und Data Scientist für BERD@NFDI | Projektkoordination AiDaLi
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-- Telefon: +49 621 181-2954
-- E-Mail: thomas.schmidt@uni-mannheim.de
-- ORCID-ID: 0000-0003-3620-3355 (https://orcid.org/0000-0003-3620-3355)
-
-
-### Dr. Renat Kaufmann
-
-Lead Data Scientist | Projektleiter
-
-Aufgaben:
-
-- Strategische Weiterentwicklung des technischen Forschungsdatenmanagements
-- Beratung von Wissenschaftler*innen zu Forschungsdatenmanagement, Data Science und KI-Tools
-- Konzeption, Beantragung, Durchführung und Koordination von Projekten im Bereich Data Science und KI
-- Vertretung der UB in Gremien
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-- Telefon: +49 621 181-2718
-- E-Mail: renat.kaufmann@uni-mannheim.de
-- ORCID-ID: 0000-0002-0331-2558 (https://orcid.org/0000-0002-0331-2558)
-
-
-### Christos Sidiropoulos, M.Ed.
-
-Full-Stack-Web-Entwickler für digitale Kulturerbe-Plattformen (Kitodo und Omeka)
-
-Aufgaben:
-
-- Mitarbeiter im Projekt „Entwicklung von Werkzeugen zur rechtssicheren Präsentation multimedialer Objekte mit Kitodo.Presentation“
-- Technischer Support, Weiter- und Softwareentwicklung von Content-Management-Systemen
-- Beratung und Schulungen im Bereich Forschungsdatenmanagement
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
-- Telefon: +49 621 181-2962
-- E-Mail: christos.sidiropoulos@uni-mannheim.de
-- ORCID-ID: 0009-0001-3341-3149 (https://orcid.org/0009-0001-3341-3149)
 
 
 ### Larissa Will, M.A.
