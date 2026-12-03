@@ -25,15 +25,13 @@ Projektmanagerin für BERD@NFDI
 
 ### Dr. Renat Kaufmann
 
-Lead Data Scientist | Projektleiter
+Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste
 
 Aufgaben:
 
-- Strategische Weiterentwicklung des technischen Forschungsdatenmanagements
-- Beratung von Wissenschaftler*innen zu Forschungsdatenmanagement, Data Science und KI-Tools
-- Konzeption, Beantragung, Durchführung und Koordination von Projekten im Bereich Data Science und KI
-- Vertretung der UB in Gremien
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
+- Projekte
+- Entwicklung
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
 - Telefon: +49 621 181-2718
 - E-Mail: renat.kaufmann@uni-mannheim.de
 - ORCID-ID: 0000-0002-0331-2558 (https://orcid.org/0000-0002-0331-2558)
@@ -57,7 +55,7 @@ Aufgaben:
 
 ### Dr. Jordi Murcia Serra
 
-Informationskompetenz und E-Learning | Fachreferent für Romanistik und Sprachlernmaterialien | Education & Training für BERD@NFDI | Projektmitarbeiter AiDaLi
+Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien
 
 Aufgaben:
 
@@ -65,8 +63,8 @@ Aufgaben:
 - Auswahl und Erschließung von Sprachlernmaterialien
 - Fachliche Beratung bei Recherchefragen
 - Durchführung von Schulungen im Fachbereich
-- Betreuung des Bereichs Informationskompetenz und E-Learning
-- Education & Training im ProjektBERD@NFDI
+- Teaching Library
+- Education & Training beiBERD@NFDI
 - Mitarbeit im ProjektAiDaLi
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-2997

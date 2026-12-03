@@ -6,20 +6,6 @@
 Bei allen Fragen und Kommentaren rund um das Thema Forschungsdaten unterstützen wir Sie gerne.
 
 
-### Dr. Irene Schumm
-
-Leiterin der Abteilung Forschungsdatenzentrum
-
-Aufgaben:
-
-- Konzeption, Beantragung, Support und Steuerung von Drittmittelprojekten
-- Beratung und Schulungen im Bereich Forschungsdatenmanagement
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 285, 68161 Mannheim
-- Telefon: +49 621 181-2955
-- E-Mail: irene.schumm@uni-mannheim.de
-- ORCID-ID: 0000-0002-0167-3683 (https://orcid.org/0000-0002-0167-3683)
-
-
 ### Jan Kamlah
 
 Data Scientist | Projektmitarbeiter (Automatische Text- und Dokumentenerkennung)
@@ -73,15 +59,13 @@ Data Steward und Data Scientist für BERD@NFDI | Projektkoordination AiDaLi
 
 ### Dr. Renat Kaufmann
 
-Lead Data Scientist | Projektleiter
+Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste
 
 Aufgaben:
 
-- Strategische Weiterentwicklung des technischen Forschungsdatenmanagements
-- Beratung von Wissenschaftler*innen zu Forschungsdatenmanagement, Data Science und KI-Tools
-- Konzeption, Beantragung, Durchführung und Koordination von Projekten im Bereich Data Science und KI
-- Vertretung der UB in Gremien
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
+- Projekte
+- Entwicklung
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
 - Telefon: +49 621 181-2718
 - E-Mail: renat.kaufmann@uni-mannheim.de
 - ORCID-ID: 0000-0002-0331-2558 (https://orcid.org/0000-0002-0331-2558)

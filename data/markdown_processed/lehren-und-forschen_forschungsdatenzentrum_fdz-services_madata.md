@@ -1,9 +1,9 @@
 ---
-title: MADATA – Forschungsdatenserver der Universität Mannheim – Nutzung, FAIR-Prüfung und Kontakt
+title: MADATA – Forschungsdatenserver der Universität Mannheim – Nutzung, Zugang und Kontakt
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/madata/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/services-of-the-fdz/madata/
 category: Services
-tags: ['Forschungsdaten', 'MADATA', 'FAIR-Prinzipien', 'DOI', 'Universitätsbibliothek', 'FDZ', 'Datenpublikation', 'Datenmanagement']
+tags: ['Forschungsdaten', 'MADATA', 'Datenserver', 'DOI', 'FAIR-Prinzipien', 'Universität Mannheim', 'FDZ', 'Datenpublikation']
 language: de
 ---
 
@@ -21,9 +21,8 @@ Zur Ressource: [https://madata.bib.uni-mannheim.de/](https://madata.bib.uni-mann
 
 ## Kontakt
 
-### Forschungsdatenzentrum (FDZ)
-
-- Team: Irene Schumm, Jan Kamlah, Phil Kolbe, David Morgan, Thomas Schmidt, Renat Kaufmann, Christos Sidiropoulos, Vasilka Paunova, Larissa Will
-- Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
-- Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
-- E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)
+**Forschungsdatenzentrum (FDZ)**
+Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
+Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
+E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

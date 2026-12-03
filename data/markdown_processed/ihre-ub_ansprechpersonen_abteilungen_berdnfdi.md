@@ -1,15 +1,15 @@
 ---
-title: BERD@NFDI – Team und Kontaktinformationen der Universitätsbibliothek Mannheim
+title: Ansprechpartner und Team für BERD@NFDI an der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/abteilungen/berdnfdi/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/contact/departments/berdnfdi/
 category: Kontakt
-tags: ['BERD@NFDI', 'Forschungsdatenmanagement', 'Data Science', 'Projektmanagement', 'Rechtsberatung', 'Informationskompetenz', 'Publikationsdienste', 'Universitätsbibliothek']
+tags: ['BERD@NFDI', 'Forschungsdatenmanagement', 'Projektmanagement', 'Rechtsberatung', 'Data Science', 'Publikationsservices', 'Schulungen', 'Universitätsbibliothek']
 language: de
 ---
 
-# BERD@NFDI – Team und Kontakt
+# Ansprechpartner und Team für BERD@NFDI
 
-Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Forschende in den Bereichen Forschungsdatenmanagement, Data Science, KI, Recht, Informationskompetenz und Publikationsdienste. Nachfolgend finden Sie die zentralen Ansprechpartner\*innen und deren Aufgabenbereiche.
+Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Forschende in den Bereichen Forschungsdatenmanagement, rechtliche Fragestellungen, Data Science, Publikationsdienste und Schulungen. Nachfolgend finden Sie die zentralen Ansprechpartner:innen und deren Aufgabenbereiche.
 
 ## Teammitglieder und Aufgabenbereiche
 
@@ -33,13 +33,10 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 ### Dr. Renat Kaufmann
 
-**Lead Data Scientist | Projektleiter**
+**Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste**
 
-- Strategische Weiterentwicklung des technischen Forschungsdatenmanagements
-- Beratung zu Forschungsdatenmanagement, Data Science und KI-Tools
-- Konzeption, Beantragung, Durchführung und Koordination von Projekten im Bereich Data Science und KI
-- Vertretung der UB in Gremien
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
+- Aufgaben: Projekte, Entwicklung
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
 - Telefon: +49 621 181-2718
 - E-Mail: [renat.kaufmann@uni-mannheim.de](mailto:renat.kaufmann@uni-mannheim.de)
 - ORCID: [0000-0002-0331-2558](https://orcid.org/0000-0002-0331-2558)
@@ -48,10 +45,11 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 **Legal Counsel für BERD@NFDI und FDZ**
 
-- Unterstützung von Forschenden
-- Rechtliche Fragestellungen im FDM-Bereich
-- Themengebiete: Datenschutz, Urheberrecht, Lizenzrecht
-- BERD Datenschutzkonzept und Plattform-Richtlinien
+- Aufgaben:
+  - Unterstützung von Forschenden
+  - Rechtliche Fragestellungen im FDM-Bereich
+  - Themengebiete: Datenschutz, Urheberrecht, Lizenzrecht
+  - BERD Datenschutzkonzept und Plattform-Richtlinien
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 249, 68161 Mannheim
 - Telefon: +49 621 181-2714
 - E-Mail: [vasilka.paunova@uni-mannheim.de](mailto:vasilka.paunova@uni-mannheim.de)
@@ -59,15 +57,16 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 ### Dr. Jordi Murcia Serra
 
-**Informationskompetenz und E-Learning | Fachreferent für Romanistik und Sprachlernmaterialien | Education & Training für BERD@NFDI | Projektmitarbeiter AiDaLi**
+**Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien | Education & Training bei BERD@NFDI**
 
-- Literaturauswahl und -erschließung für das Fach Romanistik
-- Auswahl und Erschließung von Sprachlernmaterialien
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
-- Betreuung des Bereichs Informationskompetenz und E-Learning
-- Education & Training im Projekt BERD@NFDI
-- Mitarbeit im Projekt AiDaLi
+- Aufgaben:
+  - Literaturauswahl und -erschließung für das Fach Romanistik
+  - Auswahl und Erschließung von Sprachlernmaterialien
+  - Fachliche Beratung bei Recherchefragen
+  - Durchführung von Schulungen im Fachbereich
+  - Teaching Library
+  - Education & Training bei BERD@NFDI
+  - Mitarbeit im Projekt AiDaLi
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-2997
 - E-Mail: [jordi.murcia.serra@uni-mannheim.de](mailto:jordi.murcia.serra@uni-mannheim.de)
@@ -84,11 +83,12 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 **Fachreferat Medien- und Kommunikationswissenschaft | Education & Training für BERD@NFDI | Publikationsdienste und Forschungsunterstützung**
 
-- Literaturauswahl und -erschließung für das Fach Medien- und Kommunikationswissenschaft
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
-- Education & Training im Projekt BERD@NFDI
-- Mitarbeit im Team Publikationsservices und Forschungsunterstützung
+- Aufgaben:
+  - Literaturauswahl und -erschließung für das Fach Medien- und Kommunikationswissenschaft
+  - Fachliche Beratung bei Recherchefragen
+  - Durchführung von Schulungen im Fachbereich
+  - Education & Training im Projekt BERD@NFDI
+  - Mitarbeit im Team Publikationsservices und Forschungsunterstützung
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-3958
 - E-Mail: [ellis.kolb@uni-mannheim.de](mailto:ellis.kolb@uni-mannheim.de)

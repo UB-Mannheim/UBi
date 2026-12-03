@@ -3,13 +3,13 @@ title: Informationen zum Forschungsdatenmanagement an der Universitätsbibliothe
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdm-informationen/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/information-on-research-data-management/
 category: Services
-tags: ['Forschungsdatenmanagement', 'Forschungsdatenzentrum', 'Datenmanagementpläne', 'Datenspeicherung', 'Datenarchivierung', 'Digital Humanities', 'Datenorganisation', 'Datenpublikation']
+tags: ['Forschungsdatenmanagement', 'Forschungsdatenzentrum', 'Datenmanagementplan', 'Datenarchivierung', 'Datensicherheit', 'Digital Humanities', 'Universitätsbibliothek', 'Serviceangebot']
 language: de
 ---
 
 # Informationen zum Forschungsdatenmanagement
 
-Innerhalb und außerhalb der Universität Mannheim gibt es zahlreiche Anlaufstellen rund um das Thema Forschungsdaten.
+Innerhalb und außerhalb der Universität gibt es weitere Anlaufstellen rund um Forschungsdaten.
 
 ## Weiterführende Informationen und Angebote
 
@@ -23,9 +23,7 @@ Innerhalb und außerhalb der Universität Mannheim gibt es zahlreiche Anlaufstel
 
 ## Forschungsdatenzentrum (FDZ)
 
-Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim unterstützt Forschende beim Forschungsdatenmanagement.
-
-**Team:** Irene Schumm, Jan Kamlah, Phil Kolbe, David Morgan, Thomas Schmidt, Renat Kaufmann, Christos Sidiropoulos, Vasilka Paunova, Larissa Will
+**Team:** Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 **Adresse:** Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 **Web:** [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 **E-Mail:** [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

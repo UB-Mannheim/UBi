@@ -9,9 +9,9 @@ language: de
 
 # Datenangebot des Forschungsdatenzentrums (FDZ)
 
-Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim bietet Zugang zu lizenzierten Datenbanken, selbst erstellten Datenquellen und digitalen Sammlungen. Der Schwerpunkt liegt auf spezialisierten Datensätzen aus den Wirtschafts- und Sozialwissenschaften, insbesondere Unternehmensdaten. Das FDZ übernimmt zudem Datensätze aus Forschungsprojekten der Universität, um diese langfristig für die Forschung bereitzustellen.
+Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim bietet Zugang zu lizenzierten Datenbanken, selbst erstellten Datenquellen und digitalen Sammlungen. Der Schwerpunkt liegt auf spezialisierten Datensätzen aus den Wirtschafts- und Sozialwissenschaften, insbesondere Unternehmensdaten. Das Angebot umfasst sowohl eigene Digitalisierungsprojekte als auch Daten aus Forschungsprojekten der Universität Mannheim.
 
-Eine spezifische Übersicht zu [Datenbanken für Unternehmens- und Finanzdaten](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/betriebswirtschaftslehre/corporate-and-financial-databases/) ist ebenfalls verfügbar.
+Weitere Informationen zu spezifischen Datenbanken für Unternehmens- und Finanzdaten finden Sie unter: [Datenbanken für Unternehmens- und Finanzdaten](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/betriebswirtschaftslehre/corporate-and-financial-databases/).
 
 ## Datenquellen und Datenbanken
 
@@ -20,28 +20,28 @@ Eine spezifische Übersicht zu [Datenbanken für Unternehmens- und Finanzdaten](
 Das Archiv enthält jahresweise Profile von mehreren tausend deutschen, börsennotierten Aktiengesellschaften mit Kennzahlen wie Unternehmenssitz, Tätigkeitsfeld, Mitarbeiterzahl, Beteiligungen, Aktionäre, Bilanzen sowie Gewinn- und Verlustrechnung. Die Daten basieren auf den Publikationen „[Hoppenstedt Aktienführer](https://zdb-katalog.de/title.xhtml?idn=018545750)“ und „[Saling’s Börsenpapiere](https://zdb-katalog.de/title.xhtml?idn=017997968)“.
 
 **Zugang und Nutzung:**
-Für wissenschaftliche Zwecke und Lehre freigegeben. Institutionen in Deutschland erhalten Zugang über die [Nationallizenzen](https://www.nationallizenzen.de/angebote/nlproduct.2014-03-03.9100427542?productlist_utype=NLInstitution), Einzelnutzer\*innen auf Anfrage beim FDZ. On-Site-Nutzung an allen Benutzerarbeitsplätzen der UB Mannheim möglich.
+Für wissenschaftliche Zwecke und Lehre freigegeben. Institutionen in Deutschland erhalten Zugang über die [Nationallizenzen](https://www.nationallizenzen.de/angebote/nlproduct.2014-03-03.9100427542?productlist_utype=NLInstitution), Einzelnutzer\*innen auf Anfrage beim FDZ. On-Site-Nutzung an jedem Arbeitsplatz der Universitätsbibliothek Mannheim möglich.
 
-- [Zum Aktienführer-Datenarchiv](https://digi.bib.uni-mannheim.de/aktienf%C3%BChrer/data/index.php)
+- [Zum Aktienführer-Datenarchiv](https://digi.bib.uni-mannheim.de/aktienfuehrer/)
 - [Aktienführer Knowledge Graph](https://akf.kgi.uni-mannheim.de)
 - [Aktienführer SPARQL endpoint](https://query.akf.kgi.uni-mannheim.de)
 - [Aktienführer Reconciliation Service](https://rec.akf.kgi.uni-mannheim.de)
 
 ### Konkursdatenbank
 
-Umfasst alle Konkursverfahren in den 15 größten Städten des Deutschen Kaiserreichs (1879–1914), insgesamt 55.197 Konkurse. Enthält detaillierte Angaben zu Schuldnern und Konkursverwaltern, generiert aus dem Deutschen Reichsanzeiger und Preußischen Staatsanzeiger. Entstanden im Rahmen eines rechtshistorischen Dissertationsprojekts an der Universität Mannheim.
+Enthält alle Konkursverfahren in den 15 größten Städten des Deutschen Kaiserreichs (1879–1914), insgesamt 55.197 Konkurse. Detaillierte Angaben zu Schuldnern und Konkursverwaltern, generiert aus dem Deutschen Reichsanzeiger und Preußischen Staatsanzeiger. Entstanden im Rahmen eines rechtshistorischen Dissertationsprojekts an der Universität Mannheim.
 
 **Zugang und Nutzung:**
-Nutzung unter Creative Commons Attribution 4.0 International Public License, Quellenangabe erforderlich.
+Nutzung unter Creative Commons Attribution 4.0 International Public License, mit Quellennennung.
 
 - [Zur Konkursdatenbank](https://digi.bib.uni-mannheim.de/periodika/konkursdatenbank/)
 
 ### Deutscher Reichsanzeiger und Preußischer Staatsanzeiger
 
-Digitalisierte Zeitung (1819–1945) mit amtlichen Mitteilungen, Handelsregisterveröffentlichungen und Börsen-Beilage. Volltextsuche durch OCR verfügbar.
+Digitalisierte Zeitung (1819–1945) mit amtlichen Mitteilungen, Handelsregisterveröffentlichungen und Börsen-Beilage. Volltextsuche durch OCR-Bearbeitung verfügbar.
 
 **Zugang und Nutzung:**
-Frei nutzbar, siehe [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/deed.de).
+Frei nutzbar, [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/deed.de).
 
 - [Zugang zum Reichsanzeiger](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/)
 - [Reichsanzeiger OCR Ground Truth Daten](https://github.com/UB-Mannheim/reichsanzeiger-gt)
@@ -52,13 +52,13 @@ Frei nutzbar, siehe [Public Domain Mark 1.0](https://creativecommons.org/publicd
 Statistische Jahrbücher des Deutschen Reichs, der Bundesrepublik Deutschland und der DDR (1880–1990) mit Daten zu Wirtschaft, Bevölkerung, Soziales und Gesundheit.
 
 **Zugang und Nutzung:**
-Frei nutzbar, siehe [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/deed.de).
+Frei nutzbar, [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/deed.de).
 
 - [Zu den Statistischen Jahrbüchern](https://digi.bib.uni-mannheim.de/statistische-jahrbuecher/)
 
 ### Amtliche Gemeindeverzeichnisse
 
-Digitalisierte Gemeindeverzeichnisse (1880–1976) mit historischen Volkszählungen und Bevölkerungserhebungen auf Gemeindeebene aus dem Deutschen Reich, der BRD und der DDR. OCR-basiert durchsuchbar.
+Digitalisierte Gemeindeverzeichnisse (1880–1976) mit historischen Volkszählungen und Bevölkerungserhebungen auf Gemeindeebene aus dem Deutschen Reich, der BRD und der DDR. Volltextsuche durch OCR.
 
 - [Zu den Gemeindeverzeichnissen](https://digi.bib.uni-mannheim.de/gemeindeverzeichnisse/)
 
@@ -70,7 +70,6 @@ Datenbank für Bildbenennungsstandards, entwickelt im Rahmen einer Crowdsourcing
 Nur für nicht-kommerzielle Zwecke in Forschung, Studium und Lehre. Basic Access nach Anmeldung, Full Access nach Lizenzvertrag (Kontakt: [erwerbungsleitung.ub@uni-mannheim.de](mailto:erwerbungsleitung.ub@uni-mannheim.de)).
 
 - [Zur LinguaPix Datenbank](https://linguapix.uni-mannheim.de/frontend/web/index.php)
-- [Publikation Krautz und Keuleers (2022)](https://link.springer.com/article/10.3758/s13428-021-01651-0)
 
 ### PATSTAT
 
@@ -116,13 +115,13 @@ Strukturierte Daten aus den seit 1896 erschienenen HbAG-Büchern, gescannt, OCR-
 
 ### „Lohn der Wahrheit“?: August von Kotzebue und seine Ermordung vor 200 Jahren
 
-Die Ausstellung beleuchtet Leben, Werk und Ermordung des Dramatikers August von Kotzebue. Sie zeigt Originalobjekte wie Briefe, Porträts und die Totenmaske und thematisiert die politischen und gesellschaftlichen Folgen des Attentats.
+Die Ausstellung beleuchtet Leben, Werk und Ermordung des Dramatikers August von Kotzebue. Sie zeigt Originalobjekte wie Briefe, Porträts und die Totenmaske Kotzebues und thematisiert die politischen und gesellschaftlichen Folgen des Attentats im 19. Jahrhundert.
 
 - [Zur digitalen Ausstellung](https://fdz.bib.uni-mannheim.de/kotzebue/)
 
 ### Karibische Literaturen
 
-Präsentiert studentische Posterarbeiten zu frankokaribischen Literaturen vom 20. bis 21. Jahrhundert. Themenschwerpunkte sind Identität, Kolonialgeschichte, gesellschaftlicher Wandel, Migration, Ökologie und Demokratie. Die Arbeiten entstanden im Rahmen einer Tagung und begleitender Seminare an mehreren Universitäten.
+Studentische Posterarbeiten zu frankokaribischen Literaturen vom 20. bis 21. Jahrhundert. Themenschwerpunkte: Identität, Kolonialgeschichte, gesellschaftlicher Wandel, Migration, Ökologie und Demokratie. Entstanden im Rahmen einer Tagung und begleitender Seminare an mehreren Universitäten.
 
 - [Zur digitalen Ausstellung](https://fdz.bib.uni-mannheim.de/karibische-literaturen/)
 
@@ -130,7 +129,7 @@ Präsentiert studentische Posterarbeiten zu frankokaribischen Literaturen vom 20
 
 ### Nikephoros Bibliography of Sport in Antiquity
 
-Frei zugängliche bibliografische Datenbank zu Sport und Wettkämpfen in der Antike. Verzeichnet wissenschaftliche Publikationen seit 1986, basierend auf den Bibliografien der Zeitschrift Nikephoros.
+Frei zugängliche bibliografische Datenbank zu Sport und Wettkämpfen in der Antike. Verzeichnet wissenschaftliche Publikationen seit 1986, basierend auf der Zeitschrift Nikephoros.
 
 - [Zur Bibliografie](https://fdz.bib.uni-mannheim.de/nikephoros/)
 
@@ -144,7 +143,7 @@ Forschungsdatenbank zu Quellen über Frauen und Mädchen im antiken griechischen
 
 ### Forschungsdatenzentrum (FDZ)
 
-- Team: Irene Schumm, Jan Kamlah, Phil Kolbe, David Morgan, Thomas Schmidt, Renat Kaufmann, Christos Sidiropoulos, Vasilka Paunova, Larissa Will
-- Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
-- Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
-- E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)
+Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
+Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
+E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)
