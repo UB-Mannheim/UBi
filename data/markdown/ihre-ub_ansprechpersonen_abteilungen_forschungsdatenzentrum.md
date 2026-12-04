@@ -6,14 +6,6 @@
 Bei allen Fragen und Kommentaren rund um das Thema Forschungsdaten unterstützen wir Sie gerne.
 
 
-### Jan Kamlah
-
-Data Scientist | Projektmitarbeiter (Automatische Text- und Dokumentenerkennung)
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-- Telefon: +49 621 181-2777
-- E-Mail: jan.kamlah@uni-mannheim.de
-
-
 ### Dr. Phil Kolbe
 
 Referent für Forschungsdatenmanagement (Sozialwissenschaften)
@@ -46,44 +38,6 @@ Aufgaben:
 - Telefon: +49 621 181-2714
 - E-Mail: vasilka.paunova@uni-mannheim.de
 - ORCID-ID: 0000-0002-8961-509X (https://orcid.org/0000-0002-8961-509X)
-
-
-### Thomas Schmidt, M.A.
-
-Data Steward und Data Scientist für BERD@NFDI | Projektkoordination AiDaLi
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-- Telefon: +49 621 181-2954
-- E-Mail: thomas.schmidt@uni-mannheim.de
-- ORCID-ID: 0000-0003-3620-3355 (https://orcid.org/0000-0003-3620-3355)
-
-
-### Dr. Renat Kaufmann
-
-Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste
-
-Aufgaben:
-
-- Projekte
-- Entwicklung
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
-- Telefon: +49 621 181-2718
-- E-Mail: renat.kaufmann@uni-mannheim.de
-- ORCID-ID: 0000-0002-0331-2558 (https://orcid.org/0000-0002-0331-2558)
-
-
-### Christos Sidiropoulos, M.Ed.
-
-Full-Stack-Web-Entwickler für digitale Kulturerbe-Plattformen (Kitodo und Omeka)
-
-Aufgaben:
-
-- Mitarbeiter im Projekt „Entwicklung von Werkzeugen zur rechtssicheren Präsentation multimedialer Objekte mit Kitodo.Presentation“
-- Technischer Support, Weiter- und Softwareentwicklung von Content-Management-Systemen
-- Beratung und Schulungen im Bereich Forschungsdatenmanagement
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
-- Telefon: +49 621 181-2962
-- E-Mail: christos.sidiropoulos@uni-mannheim.de
-- ORCID-ID: 0009-0001-3341-3149 (https://orcid.org/0009-0001-3341-3149)
 
 
 ### Larissa Will, M.A.

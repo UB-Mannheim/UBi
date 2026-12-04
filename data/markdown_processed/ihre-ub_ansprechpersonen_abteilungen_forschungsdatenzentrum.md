@@ -1,24 +1,25 @@
 ---
-title: Ansprechpartner und Aufgaben des Forschungsdatenzentrums der Universitätsbibliothek Mannheim
+title: Forschungsdatenzentrum – Ansprechpartner und Services der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/abteilungen/forschungsdatenzentrum/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/contact/departments/research-data-center/
 category: Kontakt
-tags: ['Forschungsdatenzentrum', 'Forschungsdatenmanagement', 'Open Science', 'Datenschutz', 'Digitalisierung', 'Rechtsberatung', 'Projektkoordination', 'Softwareentwicklung']
+tags: ['Forschungsdatenmanagement', 'Open Science', 'Rechtsberatung', 'Datenschutz', 'Urheberrecht', 'Wissenstransfer', 'AI Literacy', 'Universitätsbibliothek']
 language: de
 ---
 
 # Forschungsdatenzentrum der Universitätsbibliothek Mannheim
 
-Das Forschungsdatenzentrum unterstützt bei allen Fragen und Kommentaren rund um das Thema Forschungsdaten.
+Bei allen Fragen und Kommentaren rund um das Thema Forschungsdaten unterstützt das Forschungsdatenzentrum der Universitätsbibliothek Mannheim Forschende umfassend. Das Team bietet Beratung und Unterstützung zu Forschungsdatenmanagement, Open Science, rechtlichen Fragestellungen sowie Wissenstransfer und AI Literacy.
 
-## Ansprechpartner und Aufgabenbereiche
+## Ansprechpartner
 
-### Jan Kamlah
+### Dr. Phil Kolbe
 
-**Data Scientist | Projektmitarbeiter (Automatische Text- und Dokumentenerkennung)**
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-Telefon: +49 621 181-2777
-E-Mail: [jan.kamlah@uni-mannheim.de](mailto:jan.kamlah@uni-mannheim.de)
+**Referent für Forschungsdatenmanagement (Sozialwissenschaften)**
+Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 285, 68161 Mannheim
+Telefon: +49 621 181-2936
+E-Mail: [phil.kolbe@uni-mannheim.de](mailto:phil.kolbe@uni-mannheim.de)
+ORCID: [0009-0009-7362-0781](https://orcid.org/0009-0009-7362-0781)
 
 ### Dr. David Philip Morgan
 
@@ -28,28 +29,19 @@ Telefon: +49 621 181-2990
 E-Mail: [david.morgan@uni-mannheim.de](mailto:david.morgan@uni-mannheim.de)
 ORCID: [0000-0001-8213-451X](https://orcid.org/0000-0001-8213-451X)
 
-### Thomas Schmidt, M.A.
+### Vasilka Paunova, LL.M.
 
-**Data Steward und Data Scientist für BERD@NFDI | Projektkoordination AiDaLi**
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 264.1, 68161 Mannheim
-Telefon: +49 621 181-2954
-E-Mail: [thomas.schmidt@uni-mannheim.de](mailto:thomas.schmidt@uni-mannheim.de)
-ORCID: [0000-0003-3620-3355](https://orcid.org/0000-0003-3620-3355)
-
-### Christos Sidiropoulos, M.Ed.
-
-**Full-Stack-Web-Entwickler für digitale Kulturerbe-Plattformen (Kitodo und Omeka)**
+**Legal Counsel für BERD@NFDI und FDZ**
 Aufgaben:
 
-- Mitarbeit im Projekt „Entwicklung von Werkzeugen zur rechtssicheren Präsentation multimedialer Objekte mit Kitodo.Presentation“
-- Technischer Support, Weiter- und Softwareentwicklung von Content-Management-Systemen
-- Beratung und Schulungen im Bereich Forschungsdatenmanagement
-  Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
-  Telefon: +49 621 181-2962
-  E-Mail: [christos.sidiropoulos@uni-mannheim.de](mailto:christos.sidiropoulos@uni-mannheim.de)
-  ORCID: [0009-0001-3341-3149](https://orcid.org/0009-0001-3341-3149)
-
-______________________________________________________________________
+- Unterstützung von Forschenden
+- Rechtliche Fragestellungen im Bereich Forschungsdatenmanagement
+- Themengebiete: Datenschutz, Urheberrecht, Lizenzrecht
+- BERD Datenschutzkonzept und Plattform Richtlinien
+  Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 249, 68161 Mannheim
+  Telefon: +49 621 181-2714
+  E-Mail: [vasilka.paunova@uni-mannheim.de](mailto:vasilka.paunova@uni-mannheim.de)
+  ORCID: [0000-0002-8961-509X](https://orcid.org/0000-0002-8961-509X)
 
 ### Larissa Will, M.A.
 
