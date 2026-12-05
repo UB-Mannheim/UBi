@@ -1,16 +1,15 @@
 ---
-title: OCR-D: Workflow für werkspezifisches Training und Ground-Truth-Aufwertung – Projekt der Universitätsbibliothek Mannheim
+title: OCR-D – Workflow für werkspezifisches Training und Ground-Truth-Aufwertung – Projekt der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/projekte-der-ub/ocr-d-modelltraining/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/projects-of-the-university-library/ocr-d-modelltraining/
 category: Projekte
-tags: ['OCR-D', 'Volltexterkennung', 'Digitalisierung', 'Ground Truth', 'Modelltraining', 'DFG-Projekt', 'Bibliotheksprojekte', 'Texterkennung']
+tags: ['OCR-D', 'Volltexterkennung', 'Digitalisierung', 'Ground Truth', 'Modelltraining', 'DFG', 'Bibliotheksprojekte', 'Texterkennung']
 language: de
 ---
 
 # OCR-D: Workflow für werkspezifisches Training auf Basis generischer Modelle mit OCR-D sowie Ground-Truth-Aufwertung
 
-**Kontakt:** [Stefan Weil](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/stefan-weil/)
-
+**Kontakt:** Stefan Weil
 **Förderung:** Deutsche Forschungsgemeinschaft (DFG)
 **Laufzeit:** 2021–2023
 **Abschlussbericht:** [„Workflow für werkspezifisches Training auf Basis generischer Modelle mit OCR-D sowie Ground-Truth-Aufwertung“](https://madoc.bib.uni-mannheim.de/67174/)
@@ -23,4 +22,5 @@ Mit Hilfe generischer Modelle, die bereits mit unterschiedlichen Sprachen und Sc
 
 Ziel des Projektes ist es, dass Einrichtungen unterschiedlicher Größe möglichst einfach die Module des OCR-D-Workflows nachtrainieren können, sodass bessere Erkennungsraten für spezifische Werke erreicht werden. Die Anwender sollen dabei durch softwaretechnische Werkzeuge Anleitungen erhalten und durch Best-Practice-Empfehlungen unterstützt werden. Außerdem wird ein zentrales und öffentliches Modellrepositorium erstellt, um die Auffindbarkeit der Modelle zu gewährleisten.
 
-Weitere Informationen: [Projektseite DFG](https://gepris.dfg.de/gepris/projekt/460547474?context=projekt&task=showDetail&id=460547474&)
+Weitere Informationen:
+[Projektseite DFG](https://gepris.dfg.de/gepris/projekt/460547474?context=projekt&task=showDetail&id=460547474&)

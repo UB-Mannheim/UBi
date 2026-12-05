@@ -3,7 +3,7 @@ title: Optimierter Einsatz von OCR-Verfahren – Tesseract im OCR-D-Workflow der
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/projekte-der-ub/optimierter-einsatz-von-ocr-verfahren/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/projects-of-the-university-library/optimized-use-of-ocr-processes/
 category: Projekte
-tags: ['OCR', 'Tesseract', 'Texterkennung', 'DFG', 'Digitalisierung', 'Open Source', 'OCR-D', 'Zeitungsdigitalisierung']
+tags: ['OCR', 'Tesseract', 'Texterkennung', 'DFG', 'Digitalisierung', 'Open Source', 'Projekte', 'Zeitungen']
 language: de
 ---
 
@@ -11,7 +11,7 @@ language: de
 
 ## Tesseract als Komponente im OCR-D-Workflow
 
-**Kontakt:** [Stefan Weil](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/stefan-weil/)
+**Kontakt:** Stefan Weil
 **Förderung:** Deutsche Forschungsgemeinschaft (DFG)
 **Laufzeit:** 2018–2019
 
