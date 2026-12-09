@@ -5532,13 +5532,15 @@ Weitere Informationen finden Sie auf der [Shibboleth-Seite der Universitätsbibl
 
 ## Shibboleth-Zugang zu digitalen Medien
 
-Studierende sowie Mitarbeiterinnen und Mitarbeiter der Universität Mannheim können das Authentifizierungsverfahren Shibboleth nutzen, um komfortabel und ohne VPN von außerhalb des Campus auf lizenzierte elektronische Medien zuzugreifen.
+Studierende sowie Mitarbeiterinnen und Mitarbeiter der Universität Mannheim können das Authentifizierungsverfahren Shibboleth nutzen, um komfortabel von außerhalb des Campus auf lizenzierte digitale Medien zuzugreifen – ohne VPN.
 
-Shibboleth ermöglicht den Zugang zu lizenzierten E-Books, E-Journals und Datenbanken auf den Plattformen zahlreicher Verlage und Anbieter. Der Zugang wird auf den Seiten der Anbieter häufig als **Institutionelles Login** bezeichnet. Nutzerinnen und Nutzer wählen dort die Universität Mannheim aus einer Liste aus und melden sich anschließend mit ihrer Uni-ID über die Anmeldemaske der Universität an.
+Shibboleth ermöglicht den Zugang zu elektronischen Angeboten auf Plattformen von Verlagen oder anderen Anbietern außerhalb des Campus. Der Zugang wird auf den Seiten der Anbieter häufig als **Institutionelles Login** bezeichnet. Nutzerinnen und Nutzer wählen dort die Universität Mannheim aus einer Liste aus und melden sich anschließend mit ihrer Uni-ID über die Anmeldemaske der Universität an.
 
-**Hinweis:** Nicht alle Anbieter unterstützen Shibboleth. Der Zugang über die Universitätsbibliothek Mannheim ist aktuell auf den unten aufgeführten Plattformen möglich.
+**Beispiel:** Cambridge University Press
 
-### Unterstützte Anbieter (Auswahl)
+Nicht alle Anbieter unterstützen Shibboleth. Derzeit ist der Shibboleth-Zugang über die Universitätsbibliothek Mannheim auf den folgenden Plattformen möglich:
+
+### Übersicht der unterstützten Anbieter
 
 - American Institute of Physics
 - Annual Reviews
@@ -5598,4 +5600,4 @@ Shibboleth ermöglicht den Zugang zu lizenzierten E-Books, E-Journals und Datenb
 - Wiley
 - World Scientific Publishing
 
-Weitere Informationen und eine aktuelle Übersicht finden Sie auf der [Website der Universitätsbibliothek Mannheim](https://www.bib.uni-mannheim.de/medien/hinweise-zu-e-books-e-journals-und-datenbanken/shibboleth/).
+**Hinweis:** Die Liste der unterstützten Anbieter kann sich ändern. Nicht alle elektronischen Ressourcen sind über Shibboleth zugänglich. Bitte prüfen Sie im Einzelfall die Zugangsmöglichkeiten auf den jeweiligen Plattformen.

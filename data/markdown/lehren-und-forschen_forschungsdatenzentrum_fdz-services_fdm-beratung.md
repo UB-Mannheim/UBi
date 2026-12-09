@@ -15,7 +15,6 @@ Nächster Termin: 17. Dezember 2026
 - Wie lassen sich [Objekte](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/maobjects/) und Schriften digital Darstellen, organisieren und auch für Maschinen lesbar machen?
 - Wo kann ich einen [Datenmanagementplan](https://fdz.bib.uni-mannheim.de/madataplan) erstellen?
 - Wie kann ich die Anforderungen von Forschungsförderern in Bezug auf das [Forschungsdatenmanagement](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/datenmanagementplaene-rdmo/) erfüllen?
-- Wie verbessert die Nutzung eines [Knowledge Graphs](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/knowledge-graph-infrastruktur-und-linked-data-services/) gegenüber herkömmlichen Datenvisualisierungsmethoden die Verständlichkeit komplexer Zusammenhänge?
 
 
 
