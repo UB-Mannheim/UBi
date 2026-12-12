@@ -57,6 +57,12 @@ Aufgaben:
 ### Xiuwen Ye, M.Sc.
 
 Fachreferentin für Wirtschaftswissenschaften
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die FächerBetriebswirtschaftslehreundVolkswirtschaftslehre
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
 - Telefon: +49 621 181-3753
 - E-Mail: xiuwen.ye@uni-mannheim.de
@@ -73,6 +79,13 @@ Fachreferentin für Wirtschaftswissenschaften
 ### Dr. Rudolf Nink, M.A.
 
 Fachreferent für Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik, Philosophie
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die Fächer Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik,  Philosophie
+- Vertretung für die Fächer Medien- und Kommunikationswissenschaft, Politikwissenschaft, Psychologie, Soziologie
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 104, 68159 Mannheim
 - Telefon: +49 621 181-3053
 - E-Mail: rudolf.nink@uni-mannheim.de
@@ -89,6 +102,17 @@ Fachreferent für Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerik
 ### Viktor Boecking, M.A. (er/ihm)
 
 Leiter der Abteilung Kommunikation | Fachreferent für Geschichte
+
+Aufgaben:
+
+- Kommunikation und Öffentlichkeitsarbeit
+- Projektleitung Provenienzforschung
+- Ausstellungs- & Veranstaltungsmanagement
+- Ansprechperson Diversität & Nachhaltigkeit
+- Betreuung der historischen Sammlungen
+- Betreuung Themenkomplex Fake Science
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 284, 68161 Mannheim
 - Telefon: +49 621 181-2938
 - E-Mail: viktor.boecking@uni-mannheim.de
@@ -105,6 +129,13 @@ Leiter der Abteilung Kommunikation | Fachreferent für Geschichte
 ### Dr. Philipp Zumstein
 
 Leiter der Abteilung Publikationsservices und Forschungsunterstützung | Fachreferent für Mathematik und (Wirtschafts-)Informatik | Open-Access-Beauftragter der Universität Mannheim
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die Fächer Mathematik und Informatik
+- Fachliche Beratung bei Recherchefragen
+- Beratung bei Fragen zu Publizieren, Open Access und Forschungsunterstützung
+- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 269.1, 68161 Mannheim
 - Telefon: +49 621 181-3006
 - E-Mail: philipp.zumstein@uni-mannheim.de

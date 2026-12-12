@@ -1,13 +1,13 @@
 ---
-title: Fachreferentinnen und Fachreferenten der Universitätsbibliothek Mannheim – Fachliche Recherche und Beratung nach Fachgebieten
+title: Fachreferentinnen und Fachreferenten der Universitätsbibliothek Mannheim – Zuständigkeiten und Kontakt für fachliche Recherche
 source_url_de: https://www.bib.uni-mannheim.de/medien/fachliche-recherche/
 source_url_en: https://www.bib.uni-mannheim.de/en/resources/subject-specific-research/
-category: Services
-tags: ['Fachreferenten', 'Fachberatung', 'Recherche', 'Fachgebiete', 'Kontakt', 'Universitätsbibliothek', 'Literatur', 'Datenbanken']
+category: Kontakt
+tags: ['Fachreferenten', 'Fachberatung', 'Recherche', 'Kontakt', 'Universitätsbibliothek', 'Fachgebiete', 'Schulungen', 'Literaturauswahl']
 language: de
 ---
 
-# Fachliche Recherche an der Universitätsbibliothek Mannheim
+# Fachliche Recherche – Fachreferentinnen und Fachreferenten der Universitätsbibliothek Mannheim
 
 Für Ihr Fach bietet die Universitätsbibliothek Mannheim Literatur, Datenbanken, weitere Sucheinstiege sowie fachspezifische Recherchekurse. Für individuelle Auskünfte oder Beratungen wenden Sie sich bitte an die zuständigen Fachreferentinnen und Fachreferenten.
 
@@ -16,52 +16,86 @@ Für Ihr Fach bietet die Universitätsbibliothek Mannheim Literatur, Datenbanken
 ### Dr. Annette Klein
 
 Stellvertretende Direktorin der Universitätsbibliothek | Leiterin der Abteilung Medienbearbeitung | Fachreferentin für Allgemeines
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 279, 68161 Mannheim
-Telefon: +49 621 181-2975
-E-Mail: [annette.klein@uni-mannheim.de](mailto:annette.klein@uni-mannheim.de)
-ORCID: [0000-0001-8825-6446](https://orcid.org/0000-0001-8825-6446)
+
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SW 279, 68161 Mannheim
+- Telefon: +49 621 181-2975
+- E-Mail: [annette.klein@uni-mannheim.de](mailto:annette.klein@uni-mannheim.de)
+- ORCID: [0000-0001-8825-6446](https://orcid.org/0000-0001-8825-6446)
 
 ### Xiuwen Ye, M.Sc.
 
-Fachreferentin für Wirtschaftswissenschaften:
+Fachreferentin für:
 
-- Betriebswirtschaftslehre ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/betriebswirtschaftslehre/))
-- Volkswirtschaftslehre ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/volkswirtschaftslehre/))
+- Betriebswirtschaftslehre
+- Volkswirtschaftslehre
 
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
-Telefon: +49 621 181-3753
-E-Mail: [xiuwen.ye@uni-mannheim.de](mailto:xiuwen.ye@uni-mannheim.de)
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die Wirtschaftswissenschaften
+
+- Fachliche Beratung bei Recherchefragen
+
+- Durchführung von Schulungen im Fachbereich
+
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
+
+- Telefon: +49 621 181-3753
+
+- E-Mail: [xiuwen.ye@uni-mannheim.de](mailto:xiuwen.ye@uni-mannheim.de)
 
 ### Dr. Philipp Zumstein
 
 Leiter der Abteilung Publikationsservices und Forschungsunterstützung | Fachreferent für Mathematik und (Wirtschafts-)Informatik | Open-Access-Beauftragter der Universität Mannheim
-Fachgebiete:
 
-- Mathematik ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/))
-- (Wirtschafts-)Informatik ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/))
+Aufgaben:
 
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 269.1, 68161 Mannheim
-Telefon: +49 621 181-3006
-E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
-ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
+- Literaturauswahl und -erschließung für Mathematik und Informatik
+
+- Fachliche Beratung bei Recherchefragen
+
+- Beratung zu Publizieren, Open Access und Forschungsunterstützung
+
+- Durchführung von Schulungen im Fachbereich
+
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 269.1, 68161 Mannheim
+
+- Telefon: +49 621 181-3006
+
+- E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
+
+- ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
 
 ### Lorena Abou-Warda, M.Sc.
 
-Stellvertretende Leiterin der Abteilung Verwaltung, Haushalt, Technik | Fachreferentin für Pädagogik und Wirtschaftspädagogik ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/paedagogik-und-wirtschaftspaedagogik/))
+Stellvertretende Leiterin der Abteilung Verwaltung, Haushalt, Technik | Fachreferentin für Pädagogik und Wirtschaftspädagogik
 
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
-Telefon: +49 621 181-3929
-E-Mail: [lorena.abou.warda@uni-mannheim.de](mailto:lorena.abou.warda@uni-mannheim.de)
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
+- Telefon: +49 621 181-3929
+- E-Mail: [lorena.abou.warda@uni-mannheim.de](mailto:lorena.abou.warda@uni-mannheim.de)
 
 ### Dr. Marion von Francken-Welz
 
-Stellvertretende Leiterin der Abteilung Medienbearbeitung | Fachreferentin für Rechtswissenschaft ([Link](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/rechtswissenschaft/))
+Stellvertretende Leiterin der Abteilung Medienbearbeitung | Fachreferentin für Rechtswissenschaft
 
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Ehrenhof – Raum M 305, 68161 Mannheim
-Telefon: +49 621 181-3024
-E-Mail: [marion.francken-welz@uni-mannheim.de](mailto:marion.francken-welz@uni-mannheim.de)
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Ehrenhof – Raum M 305, 68161 Mannheim
+- Telefon: +49 621 181-3024
+- E-Mail: [marion.francken-welz@uni-mannheim.de](mailto:marion.francken-welz@uni-mannheim.de)
 
-## Hinweise
+## Fachgebiete und zugehörige Fachreferentinnen und Fachreferenten
 
-- Für alle Fachgebiete stehen Ihnen die jeweiligen Fachreferentinnen und Fachreferenten für individuelle Beratung, Rechercheunterstützung und Schulungen zur Verfügung.
-- Weitere Informationen und spezifische Rechercheeinstiege finden Sie auf den jeweiligen Fachseiten der Universitätsbibliothek Mannheim.
+| Fachgebiet | Fachreferentin/Fachreferent | Weitere Informationen |
+|---------------------------------------------|-------------------------------------|--------------------------------------------------------------------------------------------------------|
+| Allgemeines | Dr. Annette Klein | [Fachliche Recherche](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/) |
+| Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik, Philosophie | Dr. Rudolf Nink, M.A. | [Allgemeine Sprach- und Literaturwissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/allgemeine-sprach-und-literaturwissenschaft/), [Anglistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/anglistik/), [Germanistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/germanistik/), [Philosophie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/philosophie/) |
+| Betriebswirtschaftslehre, Volkswirtschaftslehre | Xiuwen Ye, M.Sc. | [Betriebswirtschaftslehre](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/betriebswirtschaftslehre/), [Volkswirtschaftslehre](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/volkswirtschaftslehre/) |
+| Geschichte | Viktor Boecking, M.A. | [Geschichte](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/geschichte/) |
+| Mathematik, (Wirtschafts-)Informatik | Dr. Philipp Zumstein | [Mathematik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/), [Informatik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/) |
+| Medien- und Kommunikationswissenschaft | Ellis Kolb | [Medien- und Kommunikationswissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/medien-und-kommunikationswissenschaft/) |
+| Pädagogik und Wirtschaftspädagogik | Lorena Abou-Warda, M.Sc. | [Pädagogik und Wirtschaftspädagogik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/paedagogik-und-wirtschaftspaedagogik/) |
+| Politikwissenschaft, Soziologie, Psychologie | Dr. Hendrik Platte | [Politikwissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/politikwissenschaft/), [Soziologie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/soziologie/), [Psychologie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/psychologie/) |
+| Rechtswissenschaft | Dr. Marion von Francken-Welz | [Rechtswissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/rechtswissenschaft/) |
+| Romanistik, Sprachlernmaterialien, Sprachpraxis | Dr. Jordi Murcia Serra | [Romanistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/romanistik/) |
+
+______________________________________________________________________
+
+Für weitere Informationen zu den einzelnen Fachgebieten und deren Rechercheangeboten besuchen Sie bitte die jeweilige Fachseite der Universitätsbibliothek Mannheim.
