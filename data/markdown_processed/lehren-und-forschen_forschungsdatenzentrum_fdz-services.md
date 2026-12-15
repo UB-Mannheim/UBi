@@ -3,7 +3,7 @@ title: Services des Forschungsdatenzentrums (FDZ) der Universitätsbibliothek Ma
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/services-of-the-fdz/
 category: Services
-tags: ['Forschungsdatenmanagement', 'FDZ', 'Datenpublikation', 'Datenmanagementpläne', 'Automatisierte Texterkennung', 'Data Science', 'Archivierung', 'Beratung']
+tags: ['Forschungsdatenmanagement', 'FDZ', 'Datenpublikation', 'Datenmanagementpläne', 'Texterkennung', 'Spracherkennung', 'Archivierung', 'Beratung']
 language: de
 ---
 
@@ -26,10 +26,6 @@ Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim unterstüt
 - [Automatisierte Spracherkennung](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/automatisierte-spracherkennung/)
 - [Eye Tracking und Facial Expression Analysis](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/eye-tracking-und-facial-expression-analysis-fea-mit-imotions/)
 - [Lizenzierung von Forschungsdaten](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/lizenzierung-von-forschungsdaten/)
-
-## Aufbereitung und Analyse
-
-- [Data Science und KI Services](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/data-science-services/)
 
 ## Datenpublikation, Teilen und Archivieren
 
