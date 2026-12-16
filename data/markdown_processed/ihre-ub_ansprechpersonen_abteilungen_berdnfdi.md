@@ -1,17 +1,17 @@
 ---
-title: Ansprechpartner und Team für BERD@NFDI an der Universitätsbibliothek Mannheim
+title: BERD@NFDI – Ansprechpartner und Team der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/abteilungen/berdnfdi/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/contact/departments/berdnfdi/
 category: Kontakt
-tags: ['BERD@NFDI', 'Forschungsdatenmanagement', 'Projektmanagement', 'Datenschutz', 'Rechtsberatung', 'Data Science', 'Publikationsdienste', 'Universitätsbibliothek']
+tags: ['BERD@NFDI', 'Forschungsdatenmanagement', 'Projektmanagement', 'Rechtsberatung', 'Data Science', 'Publikationsservices', 'Schulungen', 'Universitätsbibliothek']
 language: de
 ---
 
 # BERD@NFDI – Ansprechpartner und Team
 
-Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Forschende in den Bereichen Forschungsdatenmanagement, rechtliche Fragestellungen, Data Science, Publikationsdienste und Projektkoordination. Nachfolgend finden Sie die zentralen Ansprechpartnerinnen und Ansprechpartner sowie deren Aufgabenbereiche und Kontaktdaten.
+Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Forschende in den Bereichen Forschungsdatenmanagement, rechtliche Fragestellungen, Data Science, Publikationsdienste und Schulungen. Nachfolgend finden Sie die zentralen Ansprechpartner:innen und deren Aufgabenbereiche.
 
-## Team und Aufgabenbereiche
+## Teammitglieder und Aufgabenbereiche
 
 ### Dr. Ulrich Krieger
 
@@ -45,7 +45,11 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 **Legal Counsel für BERD@NFDI und FDZ**
 
-- Aufgaben: Unterstützung von Forschenden, rechtliche Fragestellungen im FDM-Bereich, Datenschutz, Urheberrecht, Lizenzrecht, BERD Datenschutzkonzept und Plattform-Richtlinien
+- Aufgaben:
+  - Unterstützung von Forschenden
+  - Rechtliche Fragestellungen im FDM-Bereich
+  - Datenschutz, Urheberrecht, Lizenzrecht
+  - BERD Datenschutzkonzept und Plattform-Richtlinien
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 249, 68161 Mannheim
 - Telefon: +49 621 181-2714
 - E-Mail: [vasilka.paunova@uni-mannheim.de](mailto:vasilka.paunova@uni-mannheim.de)
@@ -53,8 +57,16 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 ### Dr. Jordi Murcia Serra
 
-**Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien**
+**Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien | Education & Training bei BERD@NFDI | Mitarbeit im Projekt AiDaLi**
 
+- Aufgaben:
+  - Literaturauswahl und -erschließung für das Fach Romanistik
+  - Auswahl und Erschließung von Sprachlernmaterialien
+  - Fachliche Beratung bei Recherchefragen
+  - Durchführung von Schulungen im Fachbereich
+  - Teaching Library
+  - Education & Training bei BERD@NFDI
+  - Mitarbeit im Projekt AiDaLi
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-2997
 - E-Mail: [jordi.murcia.serra@uni-mannheim.de](mailto:jordi.murcia.serra@uni-mannheim.de)
@@ -71,6 +83,12 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 
 **Fachreferat Medien- und Kommunikationswissenschaft | Education & Training für BERD@NFDI | Publikationsdienste und Forschungsunterstützung**
 
+- Aufgaben:
+  - Literaturauswahl und -erschließung für das Fach Medien- und Kommunikationswissenschaft
+  - Fachliche Beratung bei Recherchefragen
+  - Durchführung von Schulungen im Fachbereich
+  - Education & Training im Projekt BERD@NFDI
+  - Mitarbeit im Team Publikationsservices und Forschungsunterstützung
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-3958
 - E-Mail: [ellis.kolb@uni-mannheim.de](mailto:ellis.kolb@uni-mannheim.de)
@@ -83,7 +101,3 @@ Das Team von BERD@NFDI an der Universitätsbibliothek Mannheim unterstützt Fors
 - Telefon: +49 621 181-2954
 - E-Mail: [thomas.schmidt@uni-mannheim.de](mailto:thomas.schmidt@uni-mannheim.de)
 - ORCID: [0000-0003-3620-3355](https://orcid.org/0000-0003-3620-3355)
-
-## Weitere Informationen
-
-Weitere Details zum Projekt BERD@NFDI finden Sie auf der offiziellen Webseite: [www.berd-nfdi.de](http://www.berd-nfdi.de)
