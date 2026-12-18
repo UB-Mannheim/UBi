@@ -9,56 +9,60 @@ language: de
 
 # Forschungsdatenmanagement in Projektanträgen und Datenmanagementpläne
 
-Ein [Datenmanagementplan (DMP) (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf) beschreibt den Umgang mit Forschungsdaten vor Projektbeginn und stellt die Nachvollziehbarkeit der Daten während und nach dem Projekt sicher. DMPs werden oft in formalisierter Form bei der Antragstellung oder während der Projektlaufzeit verlangt, z. B. bei Horizon Europe oder ERC Grants. Auch die DFG verlangt Informationen zum Datenmanagement, obwohl es sich dabei nicht explizit um ein DMP handelt.
+Ein [Datenmanagementplan (DMP) (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf) beschreibt den Umgang mit Forschungsdaten vor Projektbeginn und stellt die Nachvollziehbarkeit der Daten während und nach dem Projekt sicher. DMPs werden oft in formalisierter Form bei der Antragstellung oder während der Projektlaufzeit verlangt, z. B. bei Horizon Europe oder ERC Grants. Auch die DFG verlangt Informationen zum Datenmanagement, wobei es sich dabei nicht explizit um ein DMP handelt.
 
-Sie können ein DMP mit [MADataPlan](https://fdz.bib.uni-mannheim.de/madataplan) erstellen, der Instanz von RDMO an der Universität Mannheim. Dieses DMP-Tool unterstützt Forschende bei der Erstellung, Verwaltung und Speicherung von DMPs.
+Zur Erstellung eines DMPs steht [MADataPlan](https://fdz.bib.uni-mannheim.de/madataplan) zur Verfügung, die Instanz von RDMO an der Universität Mannheim. Dieses Tool unterstützt Forschende bei der Erstellung, Verwaltung und Speicherung von DMPs.
 
-DMP-Vorlagen stehen für verschiedene Förderinstitutionen zur Verfügung:
+DMP-Vorlagen folgender Institutionen sind verfügbar:
 
-- [DFG-Vorlage (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/DFG-Data-Management-Plan.pdf)
-- [ERC-Vorlage (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/ERC_Data_Management_Plan.pdf)
-- [Horizon Europe-Vorlage (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/Horizon-Europe-Data-Management-Plan.pdf)
-- [Universität Mannheim-Vorlage (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/UMA-Data-Management-Plan.pdf)
+- [DFG](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/DFG-Data-Management-Plan.pdf) (42 KB, PDF)
+- [ERC](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/ERC_Data_Management_Plan.pdf) (41 KB, PDF)
+- [Horizon Europe](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/Horizon-Europe-Data-Management-Plan.pdf) (87 KB, PDF)
+- [Universität Mannheim](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/fdz/DMPs/UMA-Data-Management-Plan.pdf) (42 KB, PDF)
 
 ## DMP und Forschungsförderung in Deutschland und Europa
 
 Die Anforderungen an einen DMP unterscheiden sich je nach Fördereinrichtung:
 
 | Förderinstitution | DMP-Anforderungen | DMP-Vorlage? |
-| --- | --- | --- |
+|------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | **Deutschland** | | |
-| Deutsche Forschungsgemeinschaft (DFG) | Informationen zum Datenmanagement werden in Abschnitt 2.4 des Antrags verlangt. Es gibt fachspezifische und programmspezifische Empfehlungen, aber keine Verpflichtung über die allgemeinen Hinweise hinauszugehen. Siehe DFG-Richtlinien zum Umgang mit Forschungsdaten. | Ja (inoffiziell), erhältlich bei MADataPlan. |
+| Deutsche Forschungsgemeinschaft (DFG) | Kein expliziter DMP, aber Informationen zum Datenmanagement werden in Abschnitt 2.4 des Antrags verlangt. Es gibt fachspezifische und programmspezifische Empfehlungen, aber keine Verpflichtung über die allgemeinen Hinweise hinauszugehen. Siehe DFG-Richtlinien zum Umgang mit Forschungsdaten. | Ja (inoffiziell), über MADataPlan |
 | Bundesministerium für Bildung und Forschung (BMBF) | Keine allgemeinen Anforderungen; Anforderungen werden individuell pro Ausschreibung festgelegt. Siehe Bundesministerium für Bildung und Forschung. | Nein |
-| Volkswagen Stiftung | Ein DMP ist Voraussetzung für die Forschungsförderung. Siehe Open Science Policy der Volkswagen Stiftung (PDF, 476 KB). | Ja (108 KB) |
-| Baden-Württemberg Stiftung | Nein | Nein |
-| Fritz Thyssen Stiftung | Nein | Nein |
-| Hans Böckler Stiftung | Nein | Nein |
+| Volkswagen Stiftung | DMP ist Voraussetzung für die Forschungsförderung. Antragstellende müssen mit dem Förderantrag ein DMP einreichen. Siehe Open Science Policy der Volkswagen Stiftung (PDF, 476 KB). | Ja (108 KB) |
+| Baden-Württemberg Stiftung | Keine DMP-Anforderungen. | Nein |
+| Fritz Thyssen Stiftung | Keine DMP-Anforderungen. | Nein |
+| Hans Böckler Stiftung | Keine DMP-Anforderungen. | Nein |
 | **Europa** | | |
-| European Research Council (ERC) | Antragstellende müssen nach den ersten sechs Monaten des Förderzeitraums ein DMP vorlegen und diesen bei wesentlichen Änderungen aktualisieren. Siehe ERC, Open Science, Abschnitt 2. Forschungsdaten in Horizon Europe. | Ja, Vorlage auf MADataPlan verfügbar. |
-| Horizon Europe | Antragstellende müssen nach den ersten sechs Monaten des Förderzeitraums einen DMP vorlegen und diesen laufend aktualisieren. Siehe Horizon Europe. | Ja, Vorlage auf MADataPlan verfügbar. |
-| European Science Foundation | Nein | Nein |
+| European Research Council (ERC) | Antragstellende müssen nach den ersten sechs Monaten des Förderzeitraums ein DMP vorlegen und diesen bei wesentlichen Änderungen aktualisieren. Siehe ERC, Open Science, Abschnitt 2. Forschungsdaten in Horizon Europe. | Ja, über MADataPlan |
+| Horizon Europe | Antragstellende müssen nach den ersten sechs Monaten des Förderzeitraums einen DMP vorlegen und diesen bei wesentlichen Änderungen laufend aktualisieren. Siehe Horizon Europe. | Ja, über MADataPlan |
+| European Science Foundation | Keine DMP-Anforderungen. | Nein |
 
 Quelle: Angepasst von CESSDA Training Team (2017–2022), [CESSDA Data Management Expert Guide](https://dmeg.cessda.eu/Data-Management-Expert-Guide/1.-Plan/European-diversity).
 
-Berücksichtigen Sie auch die **Standards für das Datenmanagement in Ihrem eigenen Forschungsbereich** (z. B. Geisteswissenschaften, Sozialwissenschaften, Wirtschaftswissenschaften). Diese geben Hinweise, was in einen DMP aufgenommen werden sollte. Nützliche Ressourcen:
+### Fachspezifische Standards und Vorlagen
 
-- [Standardisierter Datenmanagementplan für die Bildungsforschung](https://www.forschungsdaten-bildung.de/stamp) des Netzwerks Forschungsdatenbildung
+Berücksichtigen Sie die **Standards für das Datenmanagement in Ihrem eigenen Forschungsbereich** (z. B. Geisteswissenschaften, Sozialwissenschaften, Wirtschaftswissenschaften). Hilfreiche Dokumente und Tools:
+
+- [Standardisierter Datenmanagementplan für die Bildungsforschung](https://www.forschungsdaten-bildung.de/stamp) (Netzwerk Forschungsdatenbildung)
 - [Forschungsdatenmanagement in den Sozial-, Verhaltens- und Wirtschaftswissenschaften](https://www.konsortswd.de/publikation/forschungsdatenmanagement-in-den-sozial-verhaltens-und-wirtschaftswissenschaften/), Kapitel 2
-- [Leitfaden für effektive Datenmanagementpläne](https://www.icpsr.umich.edu/web/pages/datamanagement/dmp/index.html) des Interuniversitären Konsortiums für Politik- und Sozialforschung
-- [DMP-Wizard](https://www.clarin-d.net/de/aufbereiten/datenmanagementplan-entwickeln) von CLARIN-D (Geisteswissenschaften)
+- [Leitfaden für effektive Datenmanagementpläne](https://www.icpsr.umich.edu/web/pages/datamanagement/dmp/index.html) (ICPSR)
+- [DMP-Wizard](https://www.clarin-d.net/de/aufbereiten/datenmanagementplan-entwickeln) (CLARIN-D, Geisteswissenschaften)
 - [DMP-Vorlage aus dem EU-Projekt PARTHENOS](https://www.parthenos-project.eu/portal/dmp) (Geisteswissenschaften)
 
-**Inspiration gesucht?**
-Das [Digital Curation Center (DCC)](https://www.dcc.ac.uk/resources/data-management-plans/guidance-examples) bietet Beispiele für DMPs aus erfolgreichen Forschungsanträgen. Einen Überblick, wonach Gutachter suchen könnten, finden Sie im [Science Europe Practical Guide (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf).
+### Inspiration und Beispiele
 
-**Fördermittel außerhalb Deutschlands beantragen?**
-Mehr zu DMP-Anforderungen für internationale Forschungsförderung finden Sie [hier](https://dmeg.cessda.eu/Data-Management-Expert-Guide/1.-Plan/European-diversity).
+Das [Digital Curation Center (DCC)](https://www.dcc.ac.uk/resources/data-management-plans/guidance-examples) bietet Beispiele für DMPs aus erfolgreichen Forschungsanträgen. Weitere Hinweise, [wonach Gutachter suchen könnten (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf) (2,3 MB).
+
+### Forschungsförderung außerhalb Deutschlands
+
+[Hier](https://dmeg.cessda.eu/Data-Management-Expert-Guide/1.-Plan/European-diversity) finden Sie Informationen zu DMP-Anforderungen für internationale Förderanträge.
 
 ## Kontakt
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

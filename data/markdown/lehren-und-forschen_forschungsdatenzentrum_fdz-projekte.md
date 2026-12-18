@@ -83,7 +83,7 @@ Im Projekt „MaDaLi²“ unterstützt das FDZ die Entwicklung eines Data Litera
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 - Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 - Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 - E-Mail: forschungsdaten@uni-mannheim.de

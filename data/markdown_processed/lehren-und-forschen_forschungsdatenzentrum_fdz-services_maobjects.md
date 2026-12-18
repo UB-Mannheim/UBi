@@ -1,17 +1,21 @@
 ---
-title: MAObjects – Digitale Sammlungen erstellen und präsentieren mit Omeka an der Universitätsbibliothek Mannheim
+title: MAObjects – Digitale Sammlungen mit Omeka – Service und Beispiele der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/maobjects/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/services-of-the-fdz/maobjects/
 category: Services
-tags: ['Digitale Sammlungen', 'Omeka', 'Forschungsdaten', 'Virtuelle Ausstellungen', 'Metadaten', 'Open Science', 'Universitätsbibliothek', 'FDZ']
+tags: ['Digitale Sammlungen', 'Omeka', 'Forschungsdaten', 'Virtuelle Ausstellungen', 'Metadaten', 'Universitätsbibliothek', 'FDZ', 'Open Science']
 language: de
 ---
 
 # MAObjects – Digitale Sammlungen erstellen mit Omeka
 
-Die Universitätsbibliothek Mannheim bietet mit MAObjects eine Plattform zur Erstellung und Präsentation digitaler Objektsammlungen und virtueller Ausstellungen für Forschende. Über das Content-Management-System können digitale Objekte wie Bilder, Texte, Video- und Audio-Dateien hochgeladen, importiert oder eingebettet werden. Die Beschreibung der Objekte mittels standardisierter Metadaten stellt die Durchsuchbarkeit der Sammlungen sicher.
+Die Universitätsbibliothek Mannheim bietet Forschenden mit MAObjects eine Plattform zur Erstellung und Präsentation digitaler Objektsammlungen und virtueller Ausstellungen.
 
-Für die ansprechende Präsentation der Objekte steht ein Theme im Corporate Identity (CI) der Universität Mannheim zur Verfügung. Über eine API können die Daten zur weiteren Verwendung im Sinne einer offenen und reproduzierbaren Wissenschaft bereitgestellt werden.
+## Was ist MAObjects?
+
+Über das Content-Management-System können digitale Objekte (Bilder, Texte, Video- und Audio-Dateien) hochgeladen, importiert oder eingebettet werden. Die Beschreibung der Objekte mittels standardisierter Metadaten stellt die Durchsuchbarkeit der Sammlungen sicher.
+
+Für die ansprechende Präsentation der Objekte steht ein Theme im Corporate Identity (CI) der Universität Mannheim zur Verfügung. Über eine API können die Daten zur weiteren Verwendung im Sinne einer offenen und reproduzierbaren Wissenschaft angeboten werden.
 
 ## Unser Service
 
@@ -38,7 +42,7 @@ Für die technische Umsetzung der digitalen Sammlungen wird das freie, quelloffe
 ## Kontakt
 
 **Forschungsdatenzentrum (FDZ)**
-Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

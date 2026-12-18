@@ -17,13 +17,13 @@ Durch automatisierte Transkription können Sprachinhalte aus gängigen Audio- un
 
 ## Transkription größerer Datenmengen
 
-Mit dem Tool [whisply](https://github.com/tsmdt/whisply), das ebenfalls auf [whisper](https://github.com/openai/whisper) basiert, können auch große Datenmengen in kurzer Zeit lokal bearbeitet und transkribiert werden. Anleitungen zur Installation und Nutzung finden Sie auf der GitHub-Seite von [whisply](https://github.com/tsmdt/whisply).
+Mit dem Tool [whisply](https://github.com/tsmdt/whisply), das ebenfalls auf [whisper](https://github.com/openai/whisper) basiert, können Sie auch große Datenmengen in kurzer Zeit lokal bearbeiten und transkribieren. Anleitungen zur Installation und Nutzung finden Sie auf der GitHub-Seite von [whisply](https://github.com/tsmdt/whisply).
 
 Mit [maKI](https://maki.uni-mannheim.de/docs/en/) bietet die Universität Mannheim zudem einen OpenAI-kompatiblen API-Dienst an, der vollständig auf der universitätseigenen Infrastruktur betrieben wird. Transkriptionen von Audio- und Videodateien können hier mit den [Parakeet-Modellen von NVIDIA](https://maki.uni-mannheim.de/docs/guides/models/) erstellt werden. Es verlassen weder Anfragen noch Daten die Universität.
 
 ## Services des FDZ
 
-Das Forschungsdatenzentrum unterstützt Sie unter anderem in folgenden Bereichen:
+Das FDZ unterstützt Sie unter anderem in folgenden Bereichen:
 
 - Allgemeine Beratung zur Audiotranskription multimedialer Inhalte
 - Beratung zur Nutzung von noScribe und aTrain
@@ -34,7 +34,7 @@ Das Forschungsdatenzentrum unterstützt Sie unter anderem in folgenden Bereichen
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

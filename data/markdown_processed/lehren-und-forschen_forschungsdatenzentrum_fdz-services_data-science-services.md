@@ -9,7 +9,7 @@ language: de
 
 # Data Science und KI Services des FDZ
 
-Die Data Science Services des Forschungsdatenzentrums (FDZ) der Universitätsbibliothek Mannheim bieten umfassende Unterstützung in allen Phasen von Data-Science- und KI-Projekten – von der Datenerhebung und -analyse bis zur Visualisierung, Veröffentlichung und Vernetzung. Das FDZ unterstützt Sie zudem bei der Code-Entwicklung, der Auswahl geeigneter Infrastruktur, Low-Code/No-Code-Ansätzen sowie bei der Kontaktaufnahme mit Expert*innen und Partner*innen. Gerne bespricht das FDZ Ihre Fragen oder Projektideen individuell.
+Die Data Science Services des Forschungsdatenzentrums (FDZ) der Universitätsbibliothek Mannheim bieten umfassende Unterstützung in allen Phasen von Data-Science- und KI-Projekten – von der Datenerhebung und -analyse bis zur Visualisierung und Veröffentlichung. Das FDZ unterstützt zudem bei der Code-Entwicklung, der Auswahl geeigneter Infrastruktur, Low-Code/No-Code-Ansätzen sowie der Vernetzung mit Expert*innen und Partner*innen. Projektideen und Fragen können jederzeit mit dem FDZ besprochen werden.
 
 ## Leistungen des Data Science Service
 
@@ -19,39 +19,28 @@ Das FDZ bietet eine fachliche Begutachtung von Data-Science-Abschnitten in wisse
 
 ### Data Science Pipeline: Datenbeschaffung, -analyse und -präsentation
 
-Das FDZ begleitet Sie in allen Phasen der Data Science Pipeline:
+Das FDZ begleitet alle Schritte der Data Science Pipeline:
 
 - Datenbeschaffung und -aufbereitung
 - Datenbereinigung und -analyse
 - Einsatz und Training von KI-Systemen
 - Datenvisualisierung
 - Publikationsberatung
-- Unterstützung beim FAIRen Teilen und Archivieren Ihrer Daten in Datenrepositorien
+- Unterstützung beim FAIRen Teilen und Archivieren von Daten in Datenrepositorien
 
 ### Codes und Algorithmen
 
-Das FDZ unterstützt bei der Entwicklung reproduzierbarer und transparenter Forschungssoftware:
+Das FDZ unterstützt bei der Entwicklung reproduzierbarer und transparenter Forschungssoftware. Dazu gehören:
 
-- Hilfe bei der Erstellung von Open-Source-Code in Python und R
+- Hilfe beim Schreiben von Open-Source-Code in Python und R
 - Strukturierung und Dokumentation auf GitHub
 - Überprüfung von Software-Repositorien auf Problemstellen und Vollständigkeit
-- Beratung zur FAIRen Veröffentlichung und Archivierung von Forschungssoftware und -daten in Datenrepositorien
+- Beratung zur FAIRen Veröffentlichung und Archivierung von Forschungssoftware und -daten
 - Unterstützung bei der Veröffentlichung von Artikeln über Forschungssoftware und -daten in Fachzeitschriften
 
 ### Infrastruktur für Data Science
 
-Das FDZ berät umfassend zur Auswahl und Nutzung geeigneter Rechenressourcen, einschließlich High Performance Computing (HPC). Beratung zu kostenlosen Cloud-Infrastrukturen wie:
-
-- bwCloud
-- bwSync&Share
-- bwHPC
-- GWDG-Cloud
-- Kaggle
-- Google Colab
-- Google Cloud for Education
-- TPU Research Cloud
-
-Zusätzlich bietet das FDZ fachkundige Beratung zum effizienten Einsatz von Deep-Learning-Modellen in Produktionsumgebungen.
+Das FDZ berät bei der Auswahl und Nutzung geeigneter Rechenressourcen, einschließlich High Performance Computing (HPC). Es werden Empfehlungen zu kostenlosen Cloud-Infrastrukturen wie bwCloud, bwSync&Share, bwHPC, GWDG-Cloud, Kaggle, Google Colab, Google Cloud for Education und der TPU Research Cloud gegeben. Zusätzlich erfolgt Beratung zum effizienten Einsatz von Deep-Learning-Modellen in Produktionsumgebungen.
 
 ### Low-Code- und No-Code-Data Science
 
@@ -63,13 +52,12 @@ Das FDZ unterstützt bei der Auswahl und Anwendung von Low-Code- und No-Code-Too
 
 ### Vernetzung
 
-Das FDZ unterstützt bei der Suche nach Kooperationspartnern und der Organisation von Data-Science-Treffen zur Förderung des Wissens- und Erfahrungsaustauschs innerhalb der Community. Ein wichtiger Partner ist das [Mannheim Center for Data Science](https://www.uni-mannheim.de/datascience/).
+Das FDZ unterstützt bei der Suche nach Kooperationspartnern und der Organisation von Data-Science-Treffen zur Förderung des Wissens- und Erfahrungsaustauschs. Ein wichtiger Partner an der Universität Mannheim ist das [Mannheim Center for Data Science](https://www.uni-mannheim.de/datascience/).
 
 ## Kontakt
 
-### Forschungsdatenzentrum (FDZ)
-
-Team: Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+**Forschungsdatenzentrum (FDZ), Universitätsbibliothek Mannheim**
+Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

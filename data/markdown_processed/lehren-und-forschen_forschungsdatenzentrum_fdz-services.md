@@ -11,7 +11,7 @@ language: de
 
 Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim unterstützt Forschende mit vielfältigen Services rund um das Forschungsdatenmanagement.
 
-## Unterstützung im gesamten Forschungsdatenlebenszyklus
+## Gesamter Forschungsdatenlebenszyklus
 
 - [Beratung zum Forschungsdatenmanagement](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/fdm-beratung/)
 - [Research Skills](https://www.bib.uni-mannheim.de/lehren-und-forschen/research-skills/)
@@ -35,7 +35,7 @@ Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim unterstüt
 
 ## Kontakt zum Forschungsdatenzentrum (FDZ)
 
-**Team:** Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+**Team:** Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 **Adresse:** Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 **Web:** [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 **E-Mail:** [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

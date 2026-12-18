@@ -3,13 +3,13 @@ title: Informationen zum Forschungsdatenmanagement an der Universitätsbibliothe
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdm-informationen/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/information-on-research-data-management/
 category: Services
-tags: ['Forschungsdatenmanagement', 'Forschungsdatenzentrum', 'Datenmanagementplan', 'Datenarchivierung', 'Datensicherheit', 'Digital Humanities', 'Universitätsbibliothek', 'Serviceangebot']
+tags: ['Forschungsdatenmanagement', 'Forschungsdatenzentrum', 'Datenmanagementplan', 'Datenarchivierung', 'Datensicherheit', 'Digital Humanities', 'Serviceangebot', 'Universitätsbibliothek']
 language: de
 ---
 
 # Informationen zum Forschungsdatenmanagement
 
-Innerhalb und außerhalb der Universität gibt es weitere Anlaufstellen rund um Forschungsdaten.
+Die Universitätsbibliothek Mannheim bietet umfassende Informationen und Unterstützung zum Forschungsdatenmanagement (FDM). Innerhalb und außerhalb der Universität gibt es weitere Anlaufstellen rund um Forschungsdaten.
 
 ## Weiterführende Informationen und Angebote
 
@@ -21,9 +21,11 @@ Innerhalb und außerhalb der Universität gibt es weitere Anlaufstellen rund um 
 - [Datenarchivierung und -publikation](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdm-informationen/datenarchivierung-und-publikation/)
 - [Digital Humanities](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/digital-humanities/)
 
-## Forschungsdatenzentrum (FDZ)
+## Forschungsdatenzentrum (FDZ) – Kontakt
 
-**Team:** Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
+Das Forschungsdatenzentrum (FDZ) der Universitätsbibliothek Mannheim ist zentrale Anlaufstelle für Fragen rund um das Forschungsdatenmanagement.
+
+**Team:** Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
 **Adresse:** Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 **Web:** [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 **E-Mail:** [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

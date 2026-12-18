@@ -9,25 +9,24 @@ language: de
 
 # Allgemeine Sprach- und Literaturwissenschaft an der Universitätsbibliothek Mannheim
 
-Die Universitätsbibliothek Mannheim bietet umfassende Literatur, Datenbanken und Recherchezugänge für die Allgemeine Sprach- und Literaturwissenschaft. Für vertiefte Informationen zur Recherche im Fachgebiet oder Tipps zum wissenschaftlichen Arbeiten stehen Kurse und individuelle Beratung zur Verfügung.
+Die Universitätsbibliothek Mannheim bietet umfassende Literatur, Datenbanken und Recherchezugänge für die Allgemeine Sprach- und Literaturwissenschaft. Neben individuellen Beratungen stehen regelmäßig Kurse und Tutorials zur Verfügung, um die Recherchekompetenz und das wissenschaftliche Arbeiten zu fördern.
 
 ## Recherchieren
 
 ### Datenbanken
 
 - [Datenbanken zur Allgemeinen Sprach- und Literaturwissenschaft](https://www.bib.uni-mannheim.de/medien/datenbanken/?libconnect%5Bsubject%5D=3) (DBIS)
-- Direktzugänge: [JSTOR](https://www.jstor.org/), [MLA](https://dbis.ur.de/UBMAN/resources/76)
+- Direktzugriff: [JSTOR](https://www.jstor.org/), [MLA](https://dbis.ur.de/UBMAN/resources/76)
 - [Fachinformationsdienst Allgemeine und Vergleichende Literaturwissenschaft (FID AVL)](https://www.avldigital.de/de/recherchieren/)
 - [Fachinformationsdienst Linguistik](https://www.linguistik.de/de/)
 
 ### E-Journals
 
-- Elektronische Zeitschriften für das Fach über die [Elektronische Zeitschriftenbibliothek (EZB)](http://rzblx1.uni-regensburg.de/ezeit/fl.phtml?bibid=UBMAN&colors=7&lang=de%C2%ACation=G) und den [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB).
+- Elektronische Zeitschriften für das Fach finden Sie in der [Elektronischen Zeitschriftenbibliothek (EZB)](http://rzblx1.uni-regensburg.de/ezeit/fl.phtml?bibid=UBMAN&colors=7&lang=de%C2%ACation=G) und im [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB).
 
 ### E-Books
 
-- Breites E-Book-Angebot für alle Fachgebiete, recherchierbar im [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB), zugänglich im Netz der Universität Mannheim.
-- Weitere Informationen: [Hinweise zur E-Book- und Datenbanknutzung](https://www.bib.uni-mannheim.de/medien/hinweise-zu-e-books-e-journals-und-datenbanken/).
+Die UB bietet ein breites Angebot an E-Books für alle Fachgebiete, einschließlich der Allgemeinen Sprach- und Literaturwissenschaft. Die E-Books sind im [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB) recherchierbar und aus dem Netz der Universität Mannheim zugänglich. Weitere Informationen: [Hinweise zur E-Book- und Datenbanknutzung](https://www.bib.uni-mannheim.de/medien/hinweise-zu-e-books-e-journals-und-datenbanken/).
 
 **Ausgewählte E-Book-Pakete:**
 
@@ -92,11 +91,11 @@ Die Universitätsbibliothek Mannheim bietet umfassende Literatur, Datenbanken un
 
 ## Literaturstandorte
 
-- Im [Bibliotheksbereich A3](https://www.bib.uni-mannheim.de/standorte/bb-a3/) befindet sich Literatur zur Allgemeinen Sprach- und Literaturwissenschaft, frei zugänglich und thematisch aufgestellt. Ausleihen sind nur für wissenschaftliches Personal möglich.
-- Weitere Literatur im [Ausleihzentrum Schloss Westflügel](https://www.bib.uni-mannheim.de/standorte/ausleihzentrum-schloss-westfluegel/), ausleihbar mit ecUM oder UB-Chipkarte.
-- In der Lehrbuchsammlung im Ausleihzentrum Schloss Westflügel stehen wichtige Lehrbücher für Studierende der Universität Mannheim und kooperierender Einrichtungen zur Verfügung.
-- Recherche aller Bestände über den [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB).
-- Das [Leibniz-Institut für Deutsche Sprache (IDS)](http://www1.ids-mannheim.de/) bietet einen herausragenden Bestand zur Linguistik, recherchierbar im [OPAC der Bibliothek des IDS](https://ids-mannheim.bsz-bw.de/).
+- Im [Bibliotheksbereich A3](https://www.bib.uni-mannheim.de/standorte/bb-a3/) finden Sie Literatur zur Allgemeinen Sprach- und Literaturwissenschaft, die vor Ort genutzt werden kann. Die Medien sind frei zugänglich und nach Themengebieten aufgestellt. Ausleihen aus diesem Bestand sind nur für wissenschaftliches Personal der Universität Mannheim möglich.
+- Im [Ausleihzentrum Schloss Westflügel](https://www.bib.uni-mannheim.de/standorte/ausleihzentrum-schloss-westfluegel/) gibt es weitere Literatur, die mit ecUM oder UB-Chipkarte ausgeliehen werden kann.
+- In der Lehrbuchsammlung im Ausleihzentrum Schloss Westflügel stehen Studierenden der Universität Mannheim und kooperierender Einrichtungen die wichtigsten Lehrbücher in vielen Exemplaren zur Ausleihe zur Verfügung.
+- Die an der UB vorhandene Literatur ist im [Katalog Primo](https://primo.bib.uni-mannheim.de/primo-explore/search?vid=MAN_UB) recherchierbar.
+- Das [Leibniz-Institut für Deutsche Sprache (IDS)](http://www1.ids-mannheim.de/) in Mannheim verfügt über einen herausragenden Bestand zur Linguistik. Die Literatur des IDS ist im [OPAC der Bibliothek des IDS](https://ids-mannheim.bsz-bw.de/) recherchierbar.
 
 ## Forschungseinrichtungen vor Ort
 
@@ -106,7 +105,7 @@ Die Universitätsbibliothek Mannheim bietet umfassende Literatur, Datenbanken un
 
 ## Kurse und Tutorials
 
-Die Universitätsbibliothek bietet regelmäßig Schulungen zur Recherche in der Allgemeinen Sprach- und Literaturwissenschaft an. Tutorials sind jederzeit online verfügbar. Individuelle Beratung ist möglich.
+Die UB bietet regelmäßig Schulungen zur Recherche in der Allgemeinen Sprach- und Literaturwissenschaft an. Tutorials können jederzeit online absolviert werden. Individuelle Beratung ist möglich.
 
 - [Kursangebot](https://www.bib.uni-mannheim.de/services/kurse-und-tutorials/kurse/)
 - [Tutorials](https://www.bib.uni-mannheim.de/services/kurse-und-tutorials/)
@@ -115,7 +114,7 @@ Die Universitätsbibliothek bietet regelmäßig Schulungen zur Recherche in der 
 
 ## Wissenschaftliches Arbeiten
 
-Im Bestand der UB finden sich zahlreiche Ratgeber zum wissenschaftlichen Arbeiten, z.B. im [Bibliotheksbereich A3](https://www.bib.uni-mannheim.de/standorte/bb-a3/) oder in der [Lehrbuchsammlung](https://primo-49man.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,AK%2039580&tab=default_tab&search_scope=MAN_ALMA&vid=MAN_UB&facet=local4,include,MAN01-2-WEST&lang=de_DE&mode=Basic&offset=0) bei AK 39580. Die UB unterstützt mit Schulungs- und Beratungsangeboten.
+Im Bestand der UB finden Sie zahlreiche Ratgeber zum wissenschaftlichen Arbeiten, z. B. im [Bibliotheksbereich A3](https://www.bib.uni-mannheim.de/standorte/bb-a3/) oder in der [Lehrbuchsammlung](https://primo-49man.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,AK%2039580&tab=default_tab&search_scope=MAN_ALMA&vid=MAN_UB&facet=local4,include,MAN01-2-WEST&lang=de_DE&mode=Basic&offset=0) bei AK 39580. Die UB unterstützt mit Schulungs- und Beratungsangeboten.
 
 - [Schreibberatung](https://www.bib.uni-mannheim.de/services/schreibberatung/)
 - [Literaturverwaltungsprogramme](https://www.bib.uni-mannheim.de/services/zitationsverwaltungsprogramme/)
@@ -124,30 +123,8 @@ Im Bestand der UB finden sich zahlreiche Ratgeber zum wissenschaftlichen Arbeite
 
 ### Dr. Rudolf Nink, M.A.
 
-**Fachreferent für:**
-
-- Allgemeine Sprach- und Literaturwissenschaft
-- Anglistik/Amerikanistik
-- Germanistik
-- Philosophie
-
-**Vertretung für:**
-
-- Medien- und Kommunikationswissenschaft
-- Politikwissenschaft
-- Psychologie
-- Soziologie
-
-**Aufgaben:**
-
-- Literaturauswahl und -erschließung für die genannten Fächer
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
-
-**Kontakt:**
-
-- Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 104, 68159 Mannheim
-- Telefon: +49 621 181-3053
-- E-Mail: [rudolf.nink@uni-mannheim.de](mailto:rudolf.nink@uni-mannheim.de)
-
-**Vertretung:** [Dr. Hendrik Platte](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/dr-hendrik-platte/)
+Fachreferent für Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik, Philosophie
+Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 104, 68159 Mannheim
+Telefon: +49 621 181-3053
+E-Mail: [rudolf.nink@uni-mannheim.de](mailto:rudolf.nink@uni-mannheim.de)
+Vertretung: [Dr. Hendrik Platte](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/dr-hendrik-platte/)
