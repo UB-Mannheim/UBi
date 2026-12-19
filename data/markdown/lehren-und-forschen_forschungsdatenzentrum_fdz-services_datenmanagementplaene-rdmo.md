@@ -25,7 +25,7 @@ Schauen Sie sich MADataPlan an, eine Instanz von RDMO, und verwenden Sie es, um 
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 - Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 - Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 - E-Mail: forschungsdaten@uni-mannheim.de

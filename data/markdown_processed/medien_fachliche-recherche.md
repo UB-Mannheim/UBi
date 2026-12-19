@@ -1,17 +1,17 @@
 ---
-title: Fachliche Recherche an der Universitätsbibliothek Mannheim – Fachreferent:innen, Zuständigkeiten und Kontaktinformationen
+title: Fachreferentinnen und Fachreferenten der Universitätsbibliothek Mannheim – Übersicht und Kontakt für fachliche Recherche
 source_url_de: https://www.bib.uni-mannheim.de/medien/fachliche-recherche/
 source_url_en: https://www.bib.uni-mannheim.de/en/resources/subject-specific-research/
-category: Services
-tags: ['Fachreferat', 'Rechercheberatung', 'Fachliteratur', 'Datenbanken', 'Schulungen', 'Kontakt', 'Universitätsbibliothek', 'Fachgebiete']
+category: Kontakt
+tags: ['Fachreferenten', 'Fachberatung', 'Recherche', 'Universitätsbibliothek', 'Kontakt', 'Fachgebiete', 'Schulungen', 'Literaturauswahl']
 language: de
 ---
 
 # Fachliche Recherche an der Universitätsbibliothek Mannheim
 
-Für Ihr Fach bietet die Universitätsbibliothek Mannheim Literatur, Datenbanken, weitere Sucheinstiege sowie fachspezifische Recherchekurse. Für individuelle Auskünfte oder Beratung wenden Sie sich bitte an die zuständigen Fachreferent:innen.
+Für Ihr Fach bietet die Universitätsbibliothek Mannheim Literatur, Datenbanken, weitere Sucheinstiege sowie fachspezifische Recherchekurse. Für individuelle Auskünfte oder Beratungen wenden Sie sich bitte an die zuständigen Fachreferentinnen und Fachreferenten.
 
-## Übersicht der Fachreferent:innen und Zuständigkeiten
+## Übersicht der Fachreferentinnen und Fachreferenten
 
 ### Dr. Annette Klein
 
@@ -26,12 +26,14 @@ Fachreferentin für Allgemeines
 
 ### Xiuwen Ye, M.Sc.
 
-Fachreferentin für Wirtschaftswissenschaften
-(Zuständig für Betriebswirtschaftslehre und Volkswirtschaftslehre)
+Fachreferentin für:
 
-**Aufgaben:**
+- Betriebswirtschaftslehre
+- Volkswirtschaftslehre
 
-- Literaturauswahl und -erschließung für Betriebswirtschaftslehre und Volkswirtschaftslehre
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die genannten Fächer
 
 - Fachliche Beratung bei Recherchefragen
 
@@ -49,7 +51,7 @@ Leiter der Abteilung Publikationsservices und Forschungsunterstützung
 Fachreferent für Mathematik und (Wirtschafts-)Informatik
 Open-Access-Beauftragter der Universität Mannheim
 
-**Aufgaben:**
+Aufgaben:
 
 - Literaturauswahl und -erschließung für Mathematik und Informatik
 
@@ -81,7 +83,7 @@ Fachreferentin für Pädagogik und Wirtschaftspädagogik
 Stellvertretende Leiterin der Abteilung Medienbearbeitung
 Fachreferentin für Rechtswissenschaft
 
-**Aufgaben:**
+Aufgaben:
 
 - Literaturauswahl und -erschließung für Rechtswissenschaft
 
@@ -97,30 +99,19 @@ Fachreferentin für Rechtswissenschaft
 
 - E-Mail: [marion.francken-welz@uni-mannheim.de](mailto:marion.francken-welz@uni-mannheim.de)
 
-## Fachgebiete und Rechercheportale
+## Fachgebiete und zugehörige Fachreferentinnen und Fachreferenten
 
-Für jedes Fachgebiet stehen eigene Rechercheportale und weiterführende Informationen zur Verfügung:
+| Fachgebiet | Fachreferent/in | Kontakt (siehe oben) |
+|---------------------------------------------|-------------------------------|-----------------------------|
+| Allgemeines | Dr. Annette Klein | |
+| Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik, Philosophie | Dr. Rudolf Nink, M.A. | |
+| Betriebswirtschaftslehre, Volkswirtschaftslehre | Xiuwen Ye, M.Sc. | |
+| Geschichte | Viktor Boecking, M.A. | |
+| Mathematik, (Wirtschafts-)Informatik | Dr. Philipp Zumstein | |
+| Medien- und Kommunikationswissenschaft | Ellis Kolb | |
+| Pädagogik, Wirtschaftspädagogik | Lorena Abou-Warda, M.Sc. | |
+| Politikwissenschaft, Soziologie, Psychologie| Dr. Hendrik Platte | |
+| Rechtswissenschaft | Dr. Marion von Francken-Welz | |
+| Romanistik, Sprachlernmaterialien, Sprachpraxis | Dr. Jordi Murcia Serra | |
 
-- [Anglistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/anglistik/)
-- [Betriebswirtschaftslehre](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/betriebswirtschaftslehre/)
-- [Germanistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/germanistik/)
-- [Geschichte](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/geschichte/)
-- [Informatik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/)
-- [Mathematik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/mathematik-und-informatik/)
-- [Medien- und Kommunikationswissenschaften](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/medien-und-kommunikationswissenschaft/)
-- [Pädagogik und Wirtschaftspädagogik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/paedagogik-und-wirtschaftspaedagogik/)
-- [Philosophie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/philosophie/)
-- [Politikwissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/politikwissenschaft/)
-- [Psychologie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/psychologie/)
-- [Rechtswissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/rechtswissenschaft/)
-- [Romanistik](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/romanistik/)
-- [Soziologie](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/soziologie/)
-- [Allgemeine Sprach- und Literaturwissenschaft](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/allgemeine-sprach-und-literaturwissenschaft/)
-- [Volkswirtschaftslehre](https://www.bib.uni-mannheim.de/medien/fachliche-recherche/volkswirtschaftslehre/)
-
-______________________________________________________________________
-
-## Hinweise
-
-- Für individuelle Beratung und fachspezifische Recherchekurse wenden Sie sich bitte direkt an die zuständigen Fachreferent:innen.
-- Die Universitätsbibliothek bietet für alle Fachbereiche Unterstützung bei der Literaturrecherche, Datenbanknutzung und weiteren wissenschaftlichen Informationsbedarfen.
+Für individuelle Beratung und fachspezifische Recherche wenden Sie sich bitte direkt an die zuständigen Fachreferentinnen und Fachreferenten.

@@ -131,7 +131,7 @@ Wenn wir Sie unterstützen können oder Sie Fragen haben, zögern Sie nicht uns 
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 - Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 - Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 - E-Mail: forschungsdaten@uni-mannheim.de

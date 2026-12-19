@@ -343,17 +343,6 @@ Aufgaben:
 ### Dr. Hendrik Platte
 
 Fachreferent für Politikwissenschaft, Soziologie und Psychologie | Ansprechpartner EDZ
-
-Aufgaben:
-
-- Literaturauswahl und -erschließung für die Fächer Politikwissenschaft, Soziologie und Psychologie
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
-- Team Zitationsverwaltung, Beratung zu Zotero
-- Mitarbeit im Open Science Office
-- Mitarbeit im Team Publikationsservices und Forschungsunterstützung
-- Analysen im Bereich Bibliometrie
-- Beratung und Unterstützung bei Systematic Reviews
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 283, Mannheim
 - Telefon: +49 621 181-2990
 - E-Mail: hendrik.platte@uni-mannheim.de
@@ -366,16 +355,6 @@ Aufgaben:
 ### Dr. Jordi Murcia Serra
 
 Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien
-
-Aufgaben:
-
-- Literaturauswahl und -erschließung für das Fach Romanistik
-- Auswahl und Erschließung von Sprachlernmaterialien
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
-- Teaching Library
-- Education & Training beiBERD@NFDI
-- Mitarbeit im ProjektAiDaLi
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-2997
 - E-Mail: jordi.murcia.serra@uni-mannheim.de
@@ -392,13 +371,6 @@ Aufgaben:
 ### Dr. Rudolf Nink, M.A.
 
 Fachreferent für Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik, Philosophie
-
-Aufgaben:
-
-- Literaturauswahl und -erschließung für die Fächer Allgemeine Sprach- und Literaturwissenschaft, Anglistik/Amerikanistik, Germanistik,  Philosophie
-- Vertretung für die Fächer Medien- und Kommunikationswissenschaft, Politikwissenschaft, Psychologie, Soziologie
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 104, 68159 Mannheim
 - Telefon: +49 621 181-3053
 - E-Mail: rudolf.nink@uni-mannheim.de
@@ -415,12 +387,6 @@ Aufgaben:
 ### Xiuwen Ye, M.Sc.
 
 Fachreferentin für Wirtschaftswissenschaften
-
-Aufgaben:
-
-- Literaturauswahl und -erschließung für die FächerBetriebswirtschaftslehreundVolkswirtschaftslehre
-- Fachliche Beratung bei Recherchefragen
-- Durchführung von Schulungen im Fachbereich
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 272, 68161 Mannheim
 - Telefon: +49 621 181-3753
 - E-Mail: xiuwen.ye@uni-mannheim.de

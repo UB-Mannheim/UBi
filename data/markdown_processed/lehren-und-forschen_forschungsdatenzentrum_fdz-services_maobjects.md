@@ -3,7 +3,7 @@ title: MAObjects – Digitale Sammlungen mit Omeka – Service und Beispiele der
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/maobjects/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/services-of-the-fdz/maobjects/
 category: Services
-tags: ['Digitale Sammlungen', 'Omeka', 'Forschungsdaten', 'Virtuelle Ausstellungen', 'Metadaten', 'Universitätsbibliothek', 'FDZ', 'Open Science']
+tags: ['Digitale Sammlungen', 'Omeka', 'Forschungsdaten', 'Virtuelle Ausstellungen', 'Metadaten', 'Open Science', 'Universitätsbibliothek', 'FDZ']
 language: de
 ---
 
@@ -42,7 +42,7 @@ Für die technische Umsetzung der digitalen Sammlungen wird das freie, quelloffe
 ## Kontakt
 
 **Forschungsdatenzentrum (FDZ)**
-Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

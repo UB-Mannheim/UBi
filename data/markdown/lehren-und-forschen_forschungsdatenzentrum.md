@@ -60,6 +60,15 @@ Eine Infrastruktur für Befragungen und langfristige Studie an der Universität 
 Jeden vierten Donnerstag im Monat von 14:00 bis 15:00 Uhr findet eine offene FDZ-Sprechstunde statt. Eine vorherige Anmeldung ist nicht erforderlich. Zoom-Zugang zur FDZ-Sprechstunde: [https://fdz.bib.uni-mannheim.de/sprechstunde](https://fdz.bib.uni-mannheim.de/sprechstunde); Meeting-ID: 634 4362 2069; Kenncode: 884516
 
 
+### Martin Drossos, Ass. iur.
+
+Legal Counsel für BERD@NFDI und FDZ
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 249, Mannheim
+- Telefon: +49 621 181- 3796
+- E-Mail: martin.drossos@uni-mannheim.de
+- ORCID-ID: 0009-0008-4510-4926 (https://orcid.org/0009-0008-4510-4926)
+
+
 ### Dr. Phil Kolbe
 
 Referent für Forschungsdatenmanagement (Sozialwissenschaften)
@@ -105,7 +114,7 @@ Referentin für Wissenstransfer (OCR) und AI Literacy in den Projekten TransforM
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+Team: Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 - Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 - Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 - E-Mail: forschungsdaten@uni-mannheim.de

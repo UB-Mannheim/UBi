@@ -9,13 +9,13 @@ language: de
 
 # Datenmanagementpläne und MADataPlan
 
-Ein [Datenmanagementplan (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf) (DMP) beschreibt den Umgang mit Forschungsdaten vor Projektbeginn, um die Nachvollziehbarkeit der Daten während des Projekts und darüber hinaus zu gewährleisten. DMPs werden oft in formalisierter Form bei der Antragstellung oder während der Projektlaufzeit verlangt, z. B. bei Horizon Europe oder ERC Grants. Auch die Deutsche Forschungsgemeinschaft (DFG) verlangt Angaben zum Datenmanagement, obwohl es sich dabei nicht explizit um ein DMP handelt.
+Ein [Datenmanagementplan (PDF)](https://scienceeurope.org/media/4brkxxe5/se_rdm_practical_guide_extended_final.pdf) (DMP) beschreibt den Umgang mit Forschungsdaten vor Projektbeginn, um die Nachvollziehbarkeit der Daten während des Projekts und darüber hinaus zu gewährleisten. DMPs werden oft in formalisierter Form bei der Antragstellung oder während der Projektlaufzeit verlangt, z. B. bei Horizon Europe, ERC Grants. Auch die Deutsche Forschungsgemeinschaft (DFG) verlangt Angaben zum Datenmanagement, obwohl es sich dabei nicht explizit um ein DMP handelt.
 
 Weitere allgemeine Informationen zu DMPs finden Sie [hier](https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdm-informationen/datenmanagementplan/).
 
 ## Unterstützung durch das Forschungsdatenzentrum (FDZ)
 
-Das FDZ unterstützt Forschende bei der Erstellung von Datenmanagementplänen durch folgende Angebote:
+Das FDZ unterstützt Forschende bei der Erstellung eines DMP durch folgende Angebote:
 
 - Schulungen, Workshops und Beratung zu DMPs (siehe [Research Skills Seminar Series](https://www.bib.uni-mannheim.de/lehren-und-forschen/research-skills/))
 - [MADataPlan](https://fdz.bib.uni-mannheim.de/madataplan) – ein webbasiertes Tool zur Erstellung von DMPs, gehostet vom FDZ (RDMO)
@@ -30,7 +30,7 @@ Für eine Überprüfung und Beratung zu einem DMP wenden Sie sich bitte an Dr. D
 
 ### Forschungsdatenzentrum (FDZ)
 
-- Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+- Team: Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 - Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 - Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 - E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)

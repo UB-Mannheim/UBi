@@ -1,5 +1,5 @@
 ---
-title: Automatisierte Spracherkennung und Audiotranskription – Services und Tools des Forschungsdatenzentrums (FDZ) der Universitätsbibliothek Mannheim
+title: Automatisierte Spracherkennung und Audiotranskription – Services des Forschungsdatenzentrums (FDZ) der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/fdz-services/automatisierte-spracherkennung/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/research-data-center-fdz/services-of-the-fdz/automated-speech-recognition/
 category: Services
@@ -23,7 +23,7 @@ Mit [maKI](https://maki.uni-mannheim.de/docs/en/) bietet die Universität Mannhe
 
 ## Services des FDZ
 
-Das FDZ unterstützt Sie unter anderem in folgenden Bereichen:
+Das Forschungsdatenzentrum unterstützt Sie unter anderem in folgenden Bereichen:
 
 - Allgemeine Beratung zur Audiotranskription multimedialer Inhalte
 - Beratung zur Nutzung von noScribe und aTrain
@@ -34,7 +34,7 @@ Das FDZ unterstützt Sie unter anderem in folgenden Bereichen:
 
 ### Forschungsdatenzentrum (FDZ)
 
-Team: Martin Drossos, Phil Kolbe, David Morgan, Larissa Will
+**Team:** Martin Drossos, Phil Kolbe, David Morgan, Vasilka Paunova, Larissa Will
 Adresse: Universität Mannheim, Universitätsbibliothek Mannheim, Schloss Schneckenhof West, 68161 Mannheim
 Web: [fdz.bib.uni-mannheim.de](https://fdz.bib.uni-mannheim.de/)
 E-Mail: [forschungsdaten@uni-mannheim.de](mailto:forschungsdaten@uni-mannheim.de)
