@@ -58,26 +58,25 @@ E-Mail: [ehrenhof.ub@uni-mannheim.de](mailto:ehrenhof.ub@uni-mannheim.de)
 
 ### Weitere Ansprechpersonen
 
-Der Bibliotheksbereich Schloss Ehrenhof der Universitätsbibliothek Mannheim ist zentraler Anlaufpunkt für Nutzerinnen und Nutzer, die Fragen zu den Services, Beständen oder zur Nutzung des Standorts haben.
+[Zur offiziellen Seite](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/bibliotheksbereiche/bibliotheksbereich-schloss-ehrenhof/)
 
-#### Ansprechpartner
+#### Teamleitung und Kontakt
 
 ##### Veronika Kay
 
-Teamleiterin Bibliotheksbereich Schloss Ehrenhof
-Universität Mannheim, Universitätsbibliothek
-Schloss Ehrenhof – Raum M 205
-68161 Mannheim
-Telefon: +49 621 181-3025
-E-Mail: [ehrenhof.ub@uni-mannheim.de](mailto:ehrenhof.ub@uni-mannheim.de)
+- Teamleiterin Bibliotheksbereich Schloss Ehrenhof
 
 ##### Sarah Böhner
 
-Stellvertretende Teamleiterin Bibliotheksbereich Schloss Ehrenhof
-Universität Mannheim, Universitätsbibliothek
-Schloss Ehrenhof – Raum M 206
-68161 Mannheim
-Telefon: +49 621 181-3020
-E-Mail: [ehrenhof.ub@uni-mannheim.de](mailto:ehrenhof.ub@uni-mannheim.de)
+- Stellvertretende Teamleiterin Bibliotheksbereich Schloss Ehrenhof
 
-Weitere Informationen zum Bibliotheksbereich Schloss Ehrenhof finden Sie auf der [Webseite der Universitätsbibliothek Mannheim](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/bibliotheksbereiche/bibliotheksbereich-schloss-ehrenhof/).
+**Adresse:**
+Universität Mannheim
+Universitätsbibliothek
+Schloss Ehrenhof – Raum M 205/M 206
+68161 Mannheim
+
+**Telefon:** +49 621 181-3025 (Veronika Kay), +49 621 181-3020 (Sarah Böhner)
+**E-Mail:** [ehrenhof.ub@uni-mannheim.de](mailto:ehrenhof.ub@uni-mannheim.de)
+
+**Hinweis:** Für alle Anfragen zum Bibliotheksbereich Schloss Ehrenhof wenden Sie sich bitte an die oben genannten Ansprechpartnerinnen.
