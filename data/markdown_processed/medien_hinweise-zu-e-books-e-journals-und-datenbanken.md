@@ -6123,15 +6123,20 @@ Weitere Informationen finden Sie auf der [Shibboleth-Seite der Universitätsbibl
 
 ## Shibboleth-Zugang zu digitalen Medien
 
-## Shibboleth-Zugang zu digitalen Medien
+## Shibboleth – Authentifizierungsverfahren für den externen Zugriff auf lizenzierte E-Medien
 
-Studierende sowie Mitarbeiterinnen und Mitarbeiter der Universität Mannheim können das Authentifizierungsverfahren Shibboleth nutzen, um komfortabel von außerhalb des Campus auf lizenzierte elektronische Medien zuzugreifen – ein VPN ist hierfür nicht erforderlich.
+Studierende sowie Mitarbeiterinnen und Mitarbeiter der Universität Mannheim können das Shibboleth-Verfahren nutzen, um komfortabel von außerhalb des Campus auf digitale Medien zuzugreifen – ohne VPN.
 
-Shibboleth ermöglicht den Zugang zu lizenzierten elektronischen Angeboten auf Plattformen von Verlagen oder anderen Anbietern außerhalb des Campus. Der Zugang wird auf den Seiten der Anbieter häufig als **Institutionelles Login** bezeichnet. Nutzerinnen und Nutzer wählen dort die Universität Mannheim aus einer Liste aus und melden sich anschließend mit ihrer Uni-ID über die Anmeldemaske der Universität an.
+Shibboleth ist ein Authentifizierungsverfahren, das den Zugriff auf lizenzierte elektronische Angebote auf Plattformen von Verlagen oder anderen Anbietern außerhalb des Campus ermöglicht. Der Zugang wird auf den Seiten der Anbieter häufig als **Institutionelles Login** bezeichnet.
 
-**Hinweis:** Nicht alle Anbieter unterstützen Shibboleth. Der Zugang über die Universitätsbibliothek Mannheim ist aktuell auf den unten aufgeführten Plattformen möglich.
+### Nutzungshinweise
 
-### Unterstützte Anbieter (Auswahl)
+- Wählen Sie auf der Plattform des Anbieters die Universität Mannheim aus einer Liste aus.
+- Melden Sie sich anschließend über die Anmeldemaske der Universität mit Ihrer Uni-ID an.
+- Beispiel für einen Anbieter mit Shibboleth-Zugang: Cambridge University Press.
+- Nicht alle Anbieter unterstützen Shibboleth. Die folgende Übersicht zeigt die aktuell über die Universitätsbibliothek Mannheim per Shibboleth zugänglichen Plattformen.
+
+### Anbieter mit Shibboleth-Zugang
 
 - American Institute of Physics
 - Annual Reviews
@@ -6191,4 +6196,4 @@ Shibboleth ermöglicht den Zugang zu lizenzierten elektronischen Angeboten auf P
 - Wiley
 - World Scientific Publishing
 
-Weitere Informationen und eine aktuelle Übersicht finden Sie auf der [Website der Universitätsbibliothek Mannheim](https://www.bib.uni-mannheim.de/medien/hinweise-zu-e-books-e-journals-und-datenbanken/shibboleth/).
+**Hinweis:** Die Liste der Anbieter kann sich ändern. Für aktuelle Informationen besuchen Sie bitte die [Shibboleth-Seite der Universitätsbibliothek Mannheim](https://www.bib.uni-mannheim.de/medien/hinweise-zu-e-books-e-journals-und-datenbanken/shibboleth/).
