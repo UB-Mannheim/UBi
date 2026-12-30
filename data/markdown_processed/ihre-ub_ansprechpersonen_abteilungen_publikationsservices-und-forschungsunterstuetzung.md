@@ -1,9 +1,9 @@
 ---
-title: Publikationsservices und Forschungsunterstützung – Ansprechpartner und Aufgaben der Universitätsbibliothek Mannheim
+title: Publikationsservices und Forschungsunterstützung – Ansprechpartner und Kontaktinformationen der Universitätsbibliothek Mannheim
 source_url_de: https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/abteilungen/publikationsservices-und-forschungsunterstuetzung/
 source_url_en: https://www.bib.uni-mannheim.de/en/about/contact/departments/publishing-services-and-research-support/
 category: Kontakt
-tags: ['Publikationsservices', 'Forschungsunterstützung', 'Open Access', 'Mathematik', 'Informatik', 'Fachreferat', 'Beratung', 'Universitätsbibliothek']
+tags: ['Publikationsservices', 'Forschungsunterstützung', 'Open Access', 'Mathematik', 'Informatik', 'Fachreferent', 'Kontakt', 'Universitätsbibliothek']
 language: de
 ---
 
@@ -17,16 +17,7 @@ Leiter der Abteilung Publikationsservices und Forschungsunterstützung
 Fachreferent für Mathematik und (Wirtschafts-)Informatik
 Open-Access-Beauftragter der Universität Mannheim
 
-#### Aufgabenbereiche
-
-- Literaturauswahl und -erschließung für die Fächer Mathematik und Informatik
-- Fachliche Beratung bei Recherchefragen
-- Beratung zu Publizieren, Open Access und Forschungsunterstützung
-- Durchführung von Schulungen im Fachbereich
-
-#### Kontakt
-
-Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 269.1, 68161 Mannheim
-Telefon: +49 621 181-3006
-E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
-ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
+- Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 269.1, 68161 Mannheim
+- Telefon: +49 621 181-3006
+- E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
+- ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
