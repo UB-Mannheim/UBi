@@ -26,6 +26,11 @@ Projektmanagerin für BERD@NFDI
 ### Dr. Renat Kaufmann
 
 Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste
+
+Aufgaben:
+
+- Projekte
+- Entwicklung
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 280, 68161 Mannheim
 - Telefon: +49 621 181-2718
 - E-Mail: renat.kaufmann@uni-mannheim.de
@@ -35,6 +40,13 @@ Stellvertretender Leiter der Abteilung Digitale Bibliotheksdienste
 ### Vasilka Paunova, LL.M.
 
 Legal Counsel für BERD@NFDI und FDZ
+
+Aufgaben:
+
+- Unterstützung von Forschenden
+- Rechtliche Fragestellungen im FDM Bereich
+- Themengebiete Datenschutz, Urheberrecht und Lizenzrecht
+- BERD Datenschutzkonzept und Plattform Richtlinien
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum S 249, 68161 Mannheim
 - Telefon: +49 621 181-2714
 - E-Mail: vasilka.paunova@uni-mannheim.de
@@ -44,6 +56,16 @@ Legal Counsel für BERD@NFDI und FDZ
 ### Dr. Jordi Murcia Serra
 
 Leiter der Teaching Library | Fachreferent für Romanistik und Sprachlernmaterialien
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für das Fach Romanistik
+- Auswahl und Erschließung von Sprachlernmaterialien
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
+- Teaching Library
+- Education & Training beiBERD@NFDI
+- Mitarbeit im ProjektAiDaLi
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-2997
 - E-Mail: jordi.murcia.serra@uni-mannheim.de
@@ -60,6 +82,14 @@ Data Scientist | Projektmitarbeiter (Automatische Text- und Dokumentenerkennung)
 ### Ellis Kolb (keine/they/sie)
 
 Fachreferat Medien- und Kommunikationswissenschaft | Education & Training für BERD@NFDI | Publikationsdienste und Forschungsunterstützung
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für das Fach Medien- und Kommunikationswissenschaft
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
+- Education & Training im Projekt BERD@NFDI
+- Mitarbeit im Team Publikationsservices und Forschungsunterstützung
 - Adresse: Universität Mannheim, Universitätsbibliothek, A3 – Raum 105, 68159 Mannheim
 - Telefon: +49 621 181-3958
 - E-Mail: ellis.kolb@uni-mannheim.de
