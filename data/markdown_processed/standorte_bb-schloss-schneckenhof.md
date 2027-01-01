@@ -45,13 +45,11 @@ E-Mail: [schneckenhof.ub@uni-mannheim.de](mailto:schneckenhof.ub@uni-mannheim.de
 
 ### Weitere Ansprechpersonen
 
-[Zur offiziellen Seite](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/bibliotheksbereiche/bibliotheksbereich-schloss-schneckenhof/)
+Der Bibliotheksbereich Schloss Schneckenhof der Universitätsbibliothek Mannheim ist zentraler Anlaufpunkt für Nutzerinnen und Nutzer dieses Standortes. Das Team steht für alle Fragen rund um die Bibliotheksnutzung, Ausleihe und Serviceangebote zur Verfügung.
 
 #### Teamleitung und Kontakt
 
-Der Bibliotheksbereich Schloss Schneckenhof der Universitätsbibliothek Mannheim wird von einem Team geleitet. Für alle Anfragen zum Bibliotheksbereich steht das folgende Team zur Verfügung:
-
-##### Teamleitung
+##### Teamleiterin
 
 **Elisabeth Wagner**
 Teamleiterin Bibliotheksbereich Schloss Schneckenhof
@@ -61,7 +59,7 @@ Schloss Schneckenhof West – Raum SW 287
 Telefon: +49 621 181-2835
 E-Mail: [schneckenhof.ub@uni-mannheim.de](mailto:schneckenhof.ub@uni-mannheim.de)
 
-##### Stellvertretende Teamleitung
+##### Stellvertretende Teamleiterin
 
 **Lucia Oberhollenzer**
 Stellvertretende Teamleiterin Bibliotheksbereich Schloss Schneckenhof
@@ -70,3 +68,5 @@ Schloss Schneckenhof West – Raum SW 287
 68161 Mannheim
 Telefon: +49 621 181-2972
 E-Mail: [schneckenhof.ub@uni-mannheim.de](mailto:schneckenhof.ub@uni-mannheim.de)
+
+Weitere Informationen zum Bibliotheksbereich finden Sie auf der [Webseite des Bibliotheksbereichs Schloss Schneckenhof](https://www.bib.uni-mannheim.de/ihre-ub/ansprechpersonen/bibliotheksbereiche/bibliotheksbereich-schloss-schneckenhof/).

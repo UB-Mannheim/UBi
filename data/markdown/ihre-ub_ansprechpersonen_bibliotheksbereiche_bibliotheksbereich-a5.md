@@ -28,6 +28,17 @@ Stellvertretende Teamleiterin Bibliotheksbereich A5
 ### Dr. Hendrik Platte
 
 Fachreferent für Politikwissenschaft, Soziologie und Psychologie | Ansprechpartner EDZ
+
+Aufgaben:
+
+- Literaturauswahl und -erschließung für die Fächer Politikwissenschaft, Soziologie und Psychologie
+- Fachliche Beratung bei Recherchefragen
+- Durchführung von Schulungen im Fachbereich
+- Team Zitationsverwaltung, Beratung zu Zotero
+- Mitarbeit im Open Science Office
+- Mitarbeit im Team Publikationsservices und Forschungsunterstützung
+- Analysen im Bereich Bibliometrie
+- Beratung und Unterstützung bei Systematic Reviews
 - Adresse: Universität Mannheim, Universitätsbibliothek, Schloss Schneckenhof West – Raum SN 283, Mannheim
 - Telefon: +49 621 181-2990
 - E-Mail: hendrik.platte@uni-mannheim.de

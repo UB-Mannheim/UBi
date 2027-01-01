@@ -56,9 +56,9 @@ E-Mail: [a3.ub@uni-mannheim.de](mailto:a3.ub@uni-mannheim.de)
 
 ### Weitere Ansprechpersonen
 
-Der Bibliotheksbereich A3 der Universitätsbibliothek Mannheim wird von einem Team geleitet, das für alle Anliegen rund um diesen Standort zur Verfügung steht.
+Der Bibliotheksbereich A3 der Universitätsbibliothek Mannheim bietet Service und Beratung für Nutzerinnen und Nutzer. Die Leitung und stellvertretende Leitung stehen als Ansprechpartnerinnen zur Verfügung.
 
-#### Teamleitung
+#### Ansprechpartnerinnen
 
 ##### Barbara Dreisiebner
 
