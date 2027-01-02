@@ -1,5 +1,5 @@
 ---
-title: Publizieren und Open Access an der Universität Mannheim – Services, Verlagsvereinbarungen und Beratung der Universitätsbibliothek
+title: Publizieren und Open Access an der Universität Mannheim – Services, Verlagsvereinbarungen und Beratung
 source_url_de: https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/
 source_url_en: https://www.bib.uni-mannheim.de/en/teaching-and-research/publishing-and-open-access/
 category: Services
@@ -7,7 +7,7 @@ tags: ['Open Access', 'Publizieren', 'Publikationsfonds', 'Verlagsverträge', 'M
 language: de
 ---
 
-# Publizieren und Open Access
+# Publizieren und Open Access an der Universität Mannheim
 
 Die Universitätsbibliothek Mannheim berät umfassend zu den Themen Publizieren und Open Access und unterstützt Forschende mit vielfältigen Services beim Veröffentlichen ihrer Forschungsergebnisse.
 
@@ -23,160 +23,169 @@ Möglichkeiten zur Open-Access-Veröffentlichung:
 
 - Publikationsserver MADOC
 - Verlage mit Open-Access-Geschäftsmodellen (z. B. Publikationsgebühren für Autor:innen)
-- Fachrepositorien und Zeitschriften nichtkommerzieller Organisationen und Konsortien
+- Fachrepositorien und Zeitschriften nichtkommerzieller Organisationen/Konsortien
 - Forschungsdatenserver MADATA
 
-Die Regelungen zur Zweitveröffentlichung im Open Access können je nach Vertrag zwischen Autor:innen und Verlagen variieren.
+Die Regelungen zur Zweitveröffentlichung im Open Access variieren je nach Vertrag zwischen Autor:innen und Verlagen.
 
 Weitere Informationen: [open-access.net](http://open-access.net)
 
 ## Services der Universitätsbibliothek
 
-Die Universitätsbibliothek unterstützt Sie dabei, Ihre Forschungsergebnisse online und möglichst im Open Access zugänglich zu machen.
+Die UB Mannheim bietet zahlreiche Services, um Forschungsergebnisse online und möglichst im Open Access zugänglich zu machen.
 
 ### Open Access bei Verlagen – Übersicht der Vereinbarungen
 
-Profitieren Sie als Wissenschaftler:in der Universität Mannheim von zahlreichen Verlagsverträgen, die Open-Access-Publikationen ermöglichen oder vergünstigen. Die wichtigsten Konditionen im Überblick:
+Forschende der Universität Mannheim profitieren von zahlreichen Verlagsverträgen, die Open-Access-Publikationen ermöglichen oder vergünstigen. Die wichtigsten Konditionen im Überblick:
 
 #### ACM (Association for Computing Machinery)
 
-- Open Access in ACM-Zeitschriften und Proceedings ohne Kosten für „corresponding authors“ der Universität Mannheim (Publikationszeitraum: 1.3.2021–31.12.2027)
+- Open Access in ACM-Zeitschriften und Proceedings ohne Kosten für „corresponding authors“ (Publikationszeitraum: 1.3.2021–31.12.2027)
 - Voller Lesezugriff auf die ACM Digital Library
 - [Weitere Informationen und Ausnahmen](https://libraries.acm.org/subscriptions-access/publications-eligible-for-oa)
 
 #### Cambridge University Press
 
-- Kostenfreie Open-Access-Publikation in Cambridge-Zeitschriften (hybrid + gold OA) für „corresponding authors“ (Publikationszeitraum: 1.1.2019–31.12.2027)
+- Open Access in Cambridge-Zeitschriften (hybrid + gold OA) ohne Kosten für „corresponding authors“ (Publikationszeitraum: 1.1.2019–31.12.2027)
 - Nach Annahme des Manuskripts muss das Open-Access-Lizenzformular ausgefüllt werden
 - [Open-Access-Policies Cambridge](https://www.cambridge.org/core/services/open-access-policies/waivers-discounts)
 
 #### Cogitatio Press
 
-- Kostenfreie Open-Access-Publikation in allen Zeitschriften für „corresponding authors“ der Universität Mannheim (Einreichungszeitraum: 1.1.2026–31.12.2029)
-- Gilt für die Artikeltypen: research article, editorial, commentary, short notes, book reviews
-- Nutzung der Uni-Mannheim-E-Mail und Angabe der Affiliation erforderlich
-- Keine Förderung aus dem Publikationsfonds während des Vertragszeitraums nötig
+- Open Access in allen Cogitatio-Zeitschriften ohne Kosten für „corresponding authors“ (Einreichungszeitraum: 1.1.2026–31.12.2029)
+- Gilt für „research article“, „editorial“, „commentary“, „short notes“, „book reviews“
+- Affiliation und Uni-E-Mail-Adresse erforderlich
+- Keine Förderung aus dem Publikationsfonds nötig
 - [Cogitatio Press](https://www.cogitatiopress.com/)
 
 #### De Gruyter
 
-- Publish & Read Vertrag für Humanities, Social Sciences und Wirtschaft
-- Hybrides Open Access: Kostenfreie Veröffentlichung in ausgewählten Zeitschriften (Publikationszeitraum: 1.1.2022–31.12.2027)
-- Gold Open Access: 20% Rabatt auf APC in reinen OA-Zeitschriften, zusätzliche Förderung durch Publikationsfonds möglich
-- [HSS Zeitschriftenliste (PDF)](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/OA-Journals/DE_HSS_journals_list_2025.docx.pdf)
-- [Wirtschaftszeitschriften (PDF)](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/OA-Journals/DE_Economics_journals_list_2026.docx.pdf)
+- Open Access in HSS- und wirtschaftswissenschaftlichen Zeitschriften ohne Kosten (Publikationszeitraum: 1.1.2022–31.12.2027)
+- 20% Rabatt auf APC in reinen Open-Access-Zeitschriften
+- [HSS-Zeitschriftenliste (PDF)](https://degruyter-live-craftcms-assets.s3.amazonaws.com/DGB_25/Documents/OA-Journals/DE_HSS_journals_list_2025.docx.pdf)
 - [Open-Access-Zeitschriften De Gruyter](https://www.degruyter.com/publishing/publikationen/openaccess/open-access-artikel/open-access-zeitschriften?lang=de)
+- Förderung aus dem Publikationsfonds möglich
 
 #### Elsevier
 
-- DEAL-Vertrag: Kostenfreie Open-Access-Publikation in ca. 1.800 hybriden Zeitschriften (Publikationszeitraum: 1.1.2024–31.12.2028)
-- Gold Open Access: 20% Rabatt auf APC in ca. 700 OA-Zeitschriften, 15% Rabatt bei Cell Press und The Lancet
-- Förderung durch Publikationsfonds möglich
+- Open Access in ca. 1.800 hybriden Zeitschriften ohne Kosten (Publikationszeitraum: 1.1.2024–31.12.2028)
+- 20% Rabatt auf APC in ca. 700 reinen Open-Access-Zeitschriften, 15% Rabatt bei Cell Press/The Lancet
 - [Elsevier-Zeitschriftenliste](https://keeper.mpdl.mpg.de/f/7e57105c4bdf452c93fa/?dl=1)
+- Förderung aus dem Publikationsfonds möglich
 
 #### Emerald
 
-- Kostenfreie Open-Access-Publikation in hybriden und goldenen OA-Zeitschriften sowie auf der Emerald Open Research Plattform (Publikationszeitraum: 1.1.2023–31.12.2027)
+- Open Access in hybriden und reinen Zeitschriften sowie auf der Emerald Open Research Plattform ohne Kosten (Publikationszeitraum: 1.1.2023–31.12.2027)
 - Voucher-System für OA-Publikation
-- [Emerald Publishing open access publishing agreements](https://www.emeraldgrouppublishing.com/publish-with-us/publish-open-access/open-access-publishing-agreements)
+- [Emerald Open Access Agreements](https://www.emeraldgrouppublishing.com/publish-with-us/publish-open-access/open-access-publishing-agreements)
 
 #### Frontiers
 
-- Kostenfreie Open-Access-Publikation in allen Frontiers-Zeitschriften für „corresponding authors“ (Publikationszeitraum: 1.4.2024–31.12.2027)
-- Keine Förderung aus dem Publikationsfonds während des Vertragszeitraums nötig
+- Open Access in allen Frontiers-Zeitschriften ohne Kosten (Publikationszeitraum: 1.4.2024–31.12.2027)
+- Auswahl der Universität Mannheim im Einreichungsprozess erforderlich
+- Keine Förderung aus dem Publikationsfonds nötig
 - [Frontiers Zeitschriftenliste](https://www.frontiersin.org/about/journals-a-z)
 
 #### Hogrefe (PsyJOURNALS)
 
-- Kostenfreie Open-Access-Publikation in psychologischen Fachzeitschriften (PsyJOURNALS) (Publikationszeitraum: 1.1.2021–31.12.2029)
-- Gold Open Access: 25% Rabatt auf APC in reinen OA-Zeitschriften (bis 31.12.2026), Förderung durch Publikationsfonds möglich
-- [Transformation FAQ für Autor:innen](https://www.hogrefe.com/de/service/fuer-autoren/zeitschriftenautoren/openmind/transformation-faq-fuer-autorinnen)
-- [Open-Access Zeitschriften Hogrefe](https://www.hogrefe.com/de/service/fuer-autoren/zeitschriftenautoren/openmind#c41616)
+- Open Access in psychologischen Fachzeitschriften ohne Kosten (Publikationszeitraum: 1.1.2021–31.12.2029)
+- 25% Rabatt auf APC in reinen Open-Access-Zeitschriften (bis 31.12.2026)
+- Open Access Freigabe-Formular und Lizenzwahl erforderlich (Empfehlung: CC-BY)
+- [Titel- und FAQ-Liste](https://www.hogrefe.com/de/service/fuer-autoren/zeitschriftenautoren/openmind/transformation-faq-fuer-autorinnen)
+- Förderung aus dem Publikationsfonds möglich
 
 #### John Benjamins
 
-- Kostenfreie Open-Access-Publikation in allen Zeitschriften für „corresponding authors“ (Einreichungszeitraum: 1.1.2025–31.12.2027)
-- Gilt für die Artikeltypen: research article, review, introductory article
-- Nutzung der Uni-Mannheim-E-Mail und Angabe der Affiliation erforderlich
-- [John Benjamins Read & Publish Deals](https://benjamins.com/content/authors/read_publish_deals)
+- Open Access in allen Zeitschriften ohne Kosten für „corresponding authors“ (Einreichungszeitraum: 1.1.2025–31.12.2027)
+- Gilt für „research article“, „review“, „introductory article“
+- Affiliation und Uni-E-Mail-Adresse erforderlich
+- [John Benjamins Read & Publish](https://benjamins.com/content/authors/read_publish_deals)
 
 #### Karger
 
-- Kostenfreie Open-Access-Publikation in hybriden Zeitschriften (Publikationszeitraum: 1.1.2021–31.12.2029)
-- Gold Open Access: 15% Rabatt auf APC in reinen OA-Zeitschriften, Förderung durch Publikationsfonds möglich
+- Open Access in hybriden Zeitschriften ohne Kosten (Publikationszeitraum: 1.1.2021–31.12.2029)
+- 15% Rabatt auf APC in reinen Open-Access-Zeitschriften
 - [Karger Zeitschriftenliste (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/Publizieren_und_Open_Access/Karger_Journals_2024-2026_Titelliste.pdf)
+- Förderung aus dem Publikationsfonds möglich
 
 #### MDPI
 
-- 10% Rabatt auf Publikationsgebühren (APC/BPC) für Wissenschaftler:innen der Universität Mannheim
-- Kombination mehrerer MDPI-Rabatte nicht möglich
-- Förderung durch Publikationsfonds für Restkosten möglich
+- 10% Rabatt auf APC/BPC für alle MDPI-Zeitschriften und -Bücher
+- Keine Kombination mit anderen MDPI-Rabatten möglich
+- Förderung aus dem Publikationsfonds möglich
 - [MDPI Zeitschriftenliste](https://www.mdpi.com/about/journals)
-- Hinweis: Qualitätsprüfung einzelner Zeitschriften empfohlen ([Science-Artikel](https://www.science.org/content/article/fast-growing-open-access-journals-stripped-coveted-impact-factors))
+- Hinweis: Qualitätsprüfung einzelner Zeitschriften empfohlen
 
 #### SAGE
 
-- Kostenfreie Open-Access-Publikation in hybriden Zeitschriften mit „SAGE Choice“ (Publikationszeitraum: 1.1.2021–31.12.2028)
-- Gold Open Access: 20% Rabatt auf APC in reinen OA-Zeitschriften, Förderung durch Publikationsfonds möglich
-- [SAGE Open Access Portal](https://uk.sagepub.com/en-gb/eur/the-sage-open-access-portal-user-guide-for-authors-publishing-open-access-in-a-subscription-journal)
+- Open Access in hybriden Zeitschriften („SAGE Choice“) ohne Kosten (Publikationszeitraum: 1.1.2021–31.12.2028)
+- 20% Rabatt auf APC in reinen Open-Access-Zeitschriften
 - [SAGE Gold OA Zeitschriftenliste (XLSX)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/Publizieren_und_Open_Access/Kopie_von_gold-discount-eligibility-list-2026---r-p-oa-sales-agreements.xlsx)
+- Förderung aus dem Publikationsfonds möglich
 
 #### Springer Nature
 
-- DEAL-Vertrag: Kostenfreie Open-Access-Publikation in Hybridzeitschriften („Open Choice“) (Publikationszeitraum: 2020–31.12.2028)
-- Gold Open Access: 20% Rabatt auf APC in über 500 OA-Zeitschriften von BMC und SpringerOpen, Förderung durch Publikationsfonds möglich
+- Open Access in Hybridzeitschriften („Open Choice“) ohne Kosten (Publikationszeitraum: 2020–31.12.2028)
+- 20% Rabatt auf APC in über 500 reinen Open-Access-Zeitschriften (BMC, SpringerOpen)
 - [Springer-Zeitschriftenliste](https://keeper.mpdl.mpg.de/f/a6dc1e1ed4fc4becb194/?dl=1)
+- Förderung aus dem Publikationsfonds möglich
 
 #### Taylor & Francis
 
-- Kostenfreie Open-Access-Publikation in über 2.000 hybriden Zeitschriften („Open Select“) (Publikationszeitraum: 1.1.2024–31.12.2027)
-- Gold Open Access: 15% Rabatt auf APC in reinen OA-Zeitschriften, Förderung durch Publikationsfonds möglich
+- Open Access in über 2.000 hybriden Zeitschriften („Open Select“) ohne Kosten (Publikationszeitraum: 1.1.2024–31.12.2027)
+- 15% Rabatt auf APC in reinen Open-Access-Zeitschriften
 - [Open Select Journals](https://www.tandfonline.com/openaccess/openselect)
-- [Open Access Journals Taylor & Francis](https://www.tandfonline.com/openaccess/openjournals)
+- [Open Access Journals](https://www.tandfonline.com/openaccess/openjournals)
+- Förderung aus dem Publikationsfonds möglich
 
 #### Wiley
 
-- DEAL-Vertrag: Kostenfreie Open-Access-Publikation in hybriden Zeitschriften („OnlineOpen“) (Publikationszeitraum: 2019–31.12.2028)
-- Gold Open Access: 20% Rabatt auf APC in reinen OA-Zeitschriften, Förderung durch Publikationsfonds möglich
+- Open Access in hybriden Zeitschriften („OnlineOpen“) ohne Kosten (Publikationszeitraum: 2019–31.12.2028)
+- 20% Rabatt auf APC in reinen Open-Access-Zeitschriften
 - [Wiley-Zeitschriftenliste](https://keeper.mpdl.mpg.de/f/fed54cfc4e7f4c178137/?dl=1)
 - [Weitere Informationen bei Wiley](https://authorservices.wiley.com/author-resources/Journal-Authors/open-access/affiliation-policies-payments/german-projekt-deal-agreement.html)
+- Förderung aus dem Publikationsfonds möglich
 
-### Open-Access-Publikationsfonds
+## Open-Access-Publikationsfonds
 
-Für Artikel in reinen Open-Access-Zeitschriften können Publikationsgebühren (APC) anfallen. Die Universität Mannheim bietet einen [Open-Access-Publikationsfonds für Zeitschriftenartikel](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/open-access-publikationsfonds/) sowie einen [Publikationsfonds für Bücher](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/open-access-publikationsfonds-fuer-buecher/) an. Die Förderung erfolgt nach festgelegten Bedingungen.
+Für Publikationen in reinen Open-Access-Zeitschriften können Sie eine Finanzierung aus dem Open-Access-Publikationsfonds der Universität Mannheim beantragen, sofern die Bedingungen erfüllt sind.
 
-### MADOC – Publikationsserver der Universität Mannheim
+- [Open-Access-Publikationsfonds für Zeitschriftenartikel](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/open-access-publikationsfonds/)
+- [Open-Access-Publikationsfonds für Bücher](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/open-access-publikationsfonds-fuer-buecher/)
 
-Über den [Publikationsserver MADOC](https://madoc.bib.uni-mannheim.de/) können Sie Forschungsergebnisse kostenfrei, schnell und weltweit sichtbar veröffentlichen. Geeignet für Erstveröffentlichungen (z. B. Dissertationen) und Zweitveröffentlichungen (z. B. Zeitschriftenartikel, Konferenzbeiträge).
+## MADOC – Publikationsserver der Universität Mannheim
 
-### Publikationslisten in Webseiten einbinden
+Publizieren Sie Ihre Forschungsergebnisse kostenfrei, schnell und weltweit sichtbar über den Publikationsserver [MADOC](https://madoc.bib.uni-mannheim.de/). Geeignet für Erstveröffentlichungen (z. B. Dissertationen) und Zweitveröffentlichungen (z. B. Zeitschriftenartikel, Konferenzbeiträge).
+
+## Publikationslisten in Webseiten einbinden
 
 Mit dem Publikationsplugin können Sie Publikationslisten aus MADOC in Universitäts-Webseiten integrieren. Nach einmaliger Meldung in MADOC wird die Publikationsliste automatisch aktualisiert.
 
 - [Anleitung im TYPO3-Handbuch](https://intranet.uni-mannheim.de/marketing/leistungen/online/typo3-handbuch/plug-ins/)
 
-### ORCID
+## ORCID
 
-Eine [ORCID-ID](https://orcid.org/) dient der eindeutigen Identifizierung wissenschaftlicher Autor:innen. Die Universitätsbibliothek bietet einen [ORCID-Service](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/Publizieren_und_Open_Access/ORCID-Service_DE.pdf) an, um Publikationsnachweise aus MADOC in Ihren ORCID-Eintrag zu exportieren und aktuell zu halten.
+Eine ORCID-ID dient der eindeutigen Identifizierung wissenschaftlicher Autor:innen. Die Universitätsbibliothek bietet einen Service, um Publikationsnachweise aus MADOC in Ihren ORCID-Eintrag zu exportieren und aktuell zu halten.
 
-Weitere Informationen:
+- [ORCID-Service der UB Mannheim (PDF)](https://www.bib.uni-mannheim.de/media/Einrichtungen/Universitaetsbibliothek/Dokumente/Lehren_u_Forschen/Publizieren_und_Open_Access/ORCID-Service_DE.pdf)
 
+### Weitere Informationen zu ORCID
+
+- [ORCID](https://orcid.org/)
 - [ORCID DE](https://www.orcid-de.org/)
 - [What is ORCID? (Video)](https://vimeo.com/97150912)
 - [FAQ](https://www.orcid-de.org/faq/)
 - [Datenschutzrechtliches Gutachten zu ORCID in Deutschland](https://www.orcid-de.org/datenschutzrechtliches-gutachten-zu-orcid-in-deutschland-veroeffentlicht/)
 
-Die Universität Mannheim ist seit 2018 Mitglied im ORCID Deutschland Konsortium.
+## Zweitveröffentlichung
 
-### Zweitveröffentlichung
+Die Universitätsbibliothek berät zum Zweitveröffentlichungsrecht und unterstützt bei digitalen Zweitveröffentlichungen, z. B. von Monographien oder Sammelbänden.
 
-Die Universitätsbibliothek berät zu Zweitveröffentlichungsrechten und unterstützt bei digitalen Zweitveröffentlichungen, z. B. von Monographien oder Sammelbänden.
+- Beispiel: [Handbuch Quantitative Methoden](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/handbuch-quantitative-methoden/)
 
-Beispiel: [Handbuch Quantitative Methoden](https://www.bib.uni-mannheim.de/lehren-und-forschen/publizieren-und-open-access/handbuch-quantitative-methoden/)
+## MAJOURNALS – Eigene Open-Access-Zeitschrift herausgeben
 
-### MAJOURNALS – Eigene Open-Access-Zeitschrift herausgeben
-
-Mit dem Redaktionssystem Open Journal Systems (OJS) können Forschende der Universität Mannheim eigene Open-Access-Zeitschriften herausgeben. Die Universitätsbibliothek unterstützt bei der Neueinrichtung und Systempflege.
+Forschende der Universität Mannheim können mit dem Redaktionssystem Open Journal Systems (OJS) eigene Open-Access-Zeitschriften herausgeben. Die Universitätsbibliothek unterstützt bei Einrichtung, Pflege und Konfiguration.
 
 - [MAJOURNALS](https://majournals.bib.uni-mannheim.de/)
 
@@ -186,18 +195,9 @@ Bei Fragen zum Publizieren oder zu Open Access hilft das Publikationsdienste-Tea
 
 ### Ansprechpartner
 
-#### Dr. Philipp Zumstein
-
+**Dr. Philipp Zumstein**
 Open-Access-Beauftragter der Universität Mannheim
-
-- Literaturauswahl und -erschließung für Mathematik und Informatik
-- Fachliche Beratung bei Recherchefragen
-- Beratung zu Publizieren, Open Access und Forschungsunterstützung
-- Durchführung von Schulungen im Fachbereich
-
-**Kontakt:**
-
-- Adresse: Universität Mannheim, Universitätsbibliothek, Schneckenhof West – Raum SN 269.1, 68161 Mannheim
-- Telefon: +49 621 181-3006
-- E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
-- ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
+Universitätsbibliothek, Schneckenhof West – Raum SN 269.1, 68161 Mannheim
+Telefon: +49 621 181-3006
+E-Mail: [philipp.zumstein@uni-mannheim.de](mailto:philipp.zumstein@uni-mannheim.de)
+ORCID: [0000-0002-6485-9434](https://orcid.org/0000-0002-6485-9434)
